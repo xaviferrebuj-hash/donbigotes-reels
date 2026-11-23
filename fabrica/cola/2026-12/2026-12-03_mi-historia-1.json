@@ -3,7 +3,7 @@
  "fecha": "2026-12-03T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "programado",
+ "estado": "aprobado",
  "formato": "Mi historia",
  "serie": "Mi historia",
  "tecnica": "base + enlace en pantalla (semana de control)",
@@ -11,8 +11,8 @@
   "Nací en una caja de galletas, en la trastienda de una confitería de Madrid.",
   "Un día vi a una niña con un lazo que se reía con un hueco en la sonrisa.",
   "Esa noche fui a buscar su diente, y le dejé mi primera moneda.",
-  "Así empezó todo. El primer capítulo de mi historia se escucha gratis en la app.",
-  "Busca Don Bigotes en tu tienda de apps…"
+  "Así empezó todo, y desde esa noche no he parado.",
+  "Síganme para la parte 2."
  ],
  "gancho": "Mi historia · Parte 1\nLa caja de galletas",
  "categoria": "La app del Ratón Pérez",
@@ -40,13 +40,13 @@
   }
  ],
  "textos": {
-  "tiktok": "Mi historia · Parte 1. El Ratón Pérez nació en una caja de galletas, en una confitería de Madrid. Un día vio a una niña con un hueco en la sonrisa, y esa noche dejó su primera moneda. Síguenos para la parte 2. El capítulo 1 se escucha gratis en la app Don Bigotes. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
-  "instagram": "Mi historia · Parte 1. El Ratón Pérez nació en una caja de galletas, en una confitería de Madrid. Un día vio a una niña con un hueco en la sonrisa, y esa noche dejó su primera moneda. Síguenos para la parte 2. El capítulo 1 se escucha gratis en la app Don Bigotes. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+  "tiktok": "Mi historia · Parte 1. El Ratón Pérez nació en una caja de galletas, en una confitería de Madrid. Un día vio a una niña con un hueco en la sonrisa, y esa noche dejó su primera moneda. Síguenos para la parte 2. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+  "instagram": "Mi historia · Parte 1. El Ratón Pérez nació en una caja de galletas, en una confitería de Madrid. Un día vio a una niña con un hueco en la sonrisa, y esa noche dejó su primera moneda. Síguenos para la parte 2. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
   "youtube_titulo": "Cómo nació el Ratón Pérez · Mi historia, parte 1",
-  "youtube_descripcion": "Mi historia · Parte 1. El Ratón Pérez nació en una caja de galletas, en una confitería de Madrid. Un día vio a una niña con un hueco en la sonrisa, y esa noche dejó su primera moneda. Síguenos para la parte 2. El capítulo 1 se escucha gratis en la app Don Bigotes.\n\nLa historia de Don Bigotes, el cuento del Ratón Pérez en 10 capítulos: https://donbigotes.app/es-419/cuento-raton-perez/?utm_source=youtube&utm_medium=social&utm_campaign=mi-historia-1&utm_content=419\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+  "youtube_descripcion": "Mi historia · Parte 1. El Ratón Pérez nació en una caja de galletas, en una confitería de Madrid. Un día vio a una niña con un hueco en la sonrisa, y esa noche dejó su primera moneda. Síguenos para la parte 2.\n\nLa historia de Don Bigotes, el cuento del Ratón Pérez en 10 capítulos: https://donbigotes.app/es-419/cuento-raton-perez/?utm_source=youtube&utm_medium=social&utm_campaign=mi-historia-1&utm_content=419\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
   "youtube_para_ninos": false
  },
- "revision_xavi": "aprobado 21-nov 00:22",
+ "revision_xavi": "pendiente (v3, 23-nov)",
  "historial": [
   {
    "estado": "preparado",
@@ -75,22 +75,28 @@
    "fecha": "2026-11-20T23:27:30+00:00",
    "por": "Claude (chat 21-nov)",
    "nota": "TikTok + Short + Reel, 20:00"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-23T10:05:38+00:00",
+   "por": "Xavi (chat 23-nov)",
+   "nota": "v3: sin venta. Cierre que pide comentarios (o seguir, en la serie). Voz nueva. Las publicaciones de Metricool siguen con el v2 hasta que Xavi vea el v3."
   }
  ],
- "voz": {
-  "audio": "fabrica/cola/2026-12/audio/mi-historia-1-419.mp3",
-  "palabras": "fabrica/cola/2026-12/audio/mi-historia-1-419.json",
-  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
-  "creditos": 146
- },
- "salida": {
-  "mp4": "lote-2026-11-30/mi-historia-1-419.mp4",
-  "sha256": "595d1c5537bc0cccf0f5a885a709a818b040b2bad85313c227cb635e007c8c9b",
-  "bytes": 5325295
- },
  "metricool": {
   "tiktok": 436203652,
   "youtube": 436203687,
   "instagram": 436203730
+ },
+ "salida_v2": {
+  "mp4": "lote-2026-11-30/mi-historia-1-419.mp4",
+  "sha256": "595d1c5537bc0cccf0f5a885a709a818b040b2bad85313c227cb635e007c8c9b",
+  "bytes": 5325295
+ },
+ "voz_v2": {
+  "audio": "fabrica/cola/2026-12/audio/mi-historia-1-419-v2.mp3",
+  "palabras": "fabrica/cola/2026-12/audio/mi-historia-1-419-v2.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 146
  }
 }

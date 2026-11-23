@@ -3,7 +3,7 @@
  "fecha": "2026-11-30T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "programado",
+ "estado": "aprobado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "base + enlace en pantalla (semana de control)",
@@ -12,7 +12,7 @@
   "Hay noches con tantos dientes que no llego a todas las casas.",
   "Díganle que lo deje una noche más, que el Ratón Pérez no se olvida de ninguno.",
   "Esta noche paso seguro, y le dejo una carta con su nombre.",
-  "Busca Don Bigotes en tu tienda de apps…"
+  "¿De qué quieren que les hable? Cuéntenmelo en los comentarios."
  ],
  "gancho": "¿Anoche no pasó el Ratón?",
  "categoria": "La app del Ratón Pérez",
@@ -40,13 +40,13 @@
   }
  ],
  "textos": {
-  "tiktok": "¿Anoche no pasó el Ratón Pérez? Tranquilos: hay noches con tantos dientes que no llega a todas las casas. Que deje el diente una noche más. Esta noche pasa seguro, y con una carta con su nombre. Busca Don Bigotes en tu tienda de apps. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
-  "instagram": "¿Anoche no pasó el Ratón Pérez? Tranquilos: hay noches con tantos dientes que no llega a todas las casas. Que deje el diente una noche más. Esta noche pasa seguro, y con una carta con su nombre. Busca Don Bigotes en tu tienda de apps. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "tiktok": "¿Anoche no pasó el Ratón Pérez? Tranquilos: hay noches con tantos dientes que no llega a todas las casas. Que deje el diente una noche más. Esta noche pasa seguro, y con una carta con su nombre. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "instagram": "¿Anoche no pasó el Ratón Pérez? Tranquilos: hay noches con tantos dientes que no llega a todas las casas. Que deje el diente una noche más. Esta noche pasa seguro, y con una carta con su nombre. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
   "youtube_titulo": "El Ratón Pérez no pasó anoche: qué decirle",
-  "youtube_descripcion": "¿Anoche no pasó el Ratón Pérez? Tranquilos: hay noches con tantos dientes que no llega a todas las casas. Que deje el diente una noche más. Esta noche pasa seguro, y con una carta con su nombre. Busca Don Bigotes en tu tienda de apps.\n\nLa carta del Ratón Pérez con su nombre, para imprimir: https://donbigotes.app/es-419/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=no-paso-anoche&utm_content=419\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "youtube_descripcion": "¿Anoche no pasó el Ratón Pérez? Tranquilos: hay noches con tantos dientes que no llega a todas las casas. Que deje el diente una noche más. Esta noche pasa seguro, y con una carta con su nombre. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nLa carta del Ratón Pérez con su nombre, para imprimir: https://donbigotes.app/es-419/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=no-paso-anoche&utm_content=419\n\n#ratonperez #dientedeleche #crianza #donbigotes",
   "youtube_para_ninos": false
  },
- "revision_xavi": "aprobado 21-nov 00:22",
+ "revision_xavi": "pendiente (v3, 23-nov)",
  "historial": [
   {
    "estado": "preparado",
@@ -81,19 +81,14 @@
    "fecha": "2026-11-20T23:27:30+00:00",
    "por": "Claude (chat 21-nov)",
    "nota": "TikTok + Short + Reel, 20:00"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-23T10:05:38+00:00",
+   "por": "Xavi (chat 23-nov)",
+   "nota": "v3: sin venta. Cierre que pide comentarios (o seguir, en la serie). Voz nueva. Las publicaciones de Metricool siguen con el v2 hasta que Xavi vea el v3."
   }
  ],
- "voz": {
-  "audio": "fabrica/cola/2026-11/audio/no-paso-anoche-419.mp3",
-  "palabras": "fabrica/cola/2026-11/audio/no-paso-anoche-419.json",
-  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
-  "creditos": 135
- },
- "salida": {
-  "mp4": "lote-2026-11-30/no-paso-anoche-419-v2.mp4",
-  "sha256": "bb5c711b0257d565c67a7e4491cb1ba541c12496e1a3065543c911661e43dd41",
-  "bytes": 8643019
- },
  "planos_v1": [
   {
    "archivo": "cap04-1.webp",
@@ -125,5 +120,16 @@
   "tiktok": 436203211,
   "youtube": 436203267,
   "instagram": 436203296
+ },
+ "salida_v2": {
+  "mp4": "lote-2026-11-30/no-paso-anoche-419-v2.mp4",
+  "sha256": "bb5c711b0257d565c67a7e4491cb1ba541c12496e1a3065543c911661e43dd41",
+  "bytes": 8643019
+ },
+ "voz_v2": {
+  "audio": "fabrica/cola/2026-11/audio/no-paso-anoche-419-v2.mp3",
+  "palabras": "fabrica/cola/2026-11/audio/no-paso-anoche-419-v2.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 135
  }
 }

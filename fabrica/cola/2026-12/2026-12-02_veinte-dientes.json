@@ -3,7 +3,7 @@
  "fecha": "2026-12-02T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "programado",
+ "estado": "aprobado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "base + enlace en pantalla (semana de control)",
@@ -12,7 +12,7 @@
   "El primero suele caerse hacia los seis años, y el último, cerca de los doce.",
   "Son veinte noches en las que paso por su casa.",
   "Yo las apunto todas en mi libro, y ustedes pueden apuntarlas en su diario de dientes.",
-  "Busca Don Bigotes en tu tienda de apps…"
+  "¿De qué quieren que les hable? Cuéntenmelo en los comentarios."
  ],
  "gancho": "Veinte dientes, veinte visitas",
  "categoria": "La app del Ratón Pérez",
@@ -40,13 +40,13 @@
   }
  ],
  "textos": {
-  "tiktok": "¿Cuántas veces pasa el Ratón Pérez por tu casa? Veinte: una por cada diente de leche. El primero suele caerse hacia los seis años y el último, cerca de los doce. Él las apunta todas en su libro; ustedes, en el diario de dientes. Busca Don Bigotes en tu tienda de apps. donbigotes.app\n\n#ratonperez #dientedeleche #primerdiente #donbigotes",
-  "instagram": "¿Cuántas veces pasa el Ratón Pérez por tu casa? Veinte: una por cada diente de leche. El primero suele caerse hacia los seis años y el último, cerca de los doce. Él las apunta todas en su libro; ustedes, en el diario de dientes. Busca Don Bigotes en tu tienda de apps. donbigotes.app\n\n#ratonperez #dientedeleche #primerdiente #donbigotes",
+  "tiktok": "¿Cuántas veces pasa el Ratón Pérez por tu casa? Veinte: una por cada diente de leche. El primero suele caerse hacia los seis años y el último, cerca de los doce. Él las apunta todas en su libro; ustedes, en el diario de dientes. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #primerdiente #donbigotes",
+  "instagram": "¿Cuántas veces pasa el Ratón Pérez por tu casa? Veinte: una por cada diente de leche. El primero suele caerse hacia los seis años y el último, cerca de los doce. Él las apunta todas en su libro; ustedes, en el diario de dientes. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #primerdiente #donbigotes",
   "youtube_titulo": "¿Cuántos dientes de leche se caen? Las 20 visitas del Ratón Pérez",
-  "youtube_descripcion": "¿Cuántas veces pasa el Ratón Pérez por tu casa? Veinte: una por cada diente de leche. El primero suele caerse hacia los seis años y el último, cerca de los doce. Él las apunta todas en su libro; ustedes, en el diario de dientes. Busca Don Bigotes en tu tienda de apps.\n\nEl diario de dientes de leche, gratis: https://donbigotes.app/es-419/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=veinte-dientes&utm_content=419\n\n#ratonperez #dientedeleche #primerdiente #donbigotes",
+  "youtube_descripcion": "¿Cuántas veces pasa el Ratón Pérez por tu casa? Veinte: una por cada diente de leche. El primero suele caerse hacia los seis años y el último, cerca de los doce. Él las apunta todas en su libro; ustedes, en el diario de dientes. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nEl diario de dientes de leche, gratis: https://donbigotes.app/es-419/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=veinte-dientes&utm_content=419\n\n#ratonperez #dientedeleche #primerdiente #donbigotes",
   "youtube_para_ninos": false
  },
- "revision_xavi": "aprobado 21-nov 00:22",
+ "revision_xavi": "pendiente (v3, 23-nov)",
  "historial": [
   {
    "estado": "preparado",
@@ -81,19 +81,14 @@
    "fecha": "2026-11-20T23:27:30+00:00",
    "por": "Claude (chat 21-nov)",
    "nota": "TikTok + Short + Reel, 20:00"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-23T10:05:38+00:00",
+   "por": "Xavi (chat 23-nov)",
+   "nota": "v3: sin venta. Cierre que pide comentarios (o seguir, en la serie). Voz nueva. Las publicaciones de Metricool siguen con el v2 hasta que Xavi vea el v3."
   }
  ],
- "voz": {
-  "audio": "fabrica/cola/2026-12/audio/veinte-dientes-419.mp3",
-  "palabras": "fabrica/cola/2026-12/audio/veinte-dientes-419.json",
-  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
-  "creditos": 128
- },
- "salida": {
-  "mp4": "lote-2026-11-30/veinte-dientes-419-v2.mp4",
-  "sha256": "6a16e038e8b07f7cb06189d9b38f5c08bb7d867cca62d87a59b0192cfe0fae85",
-  "bytes": 8863044
- },
  "planos_v1": [
   {
    "archivo": "cap07-2.webp",
@@ -125,5 +120,16 @@
   "tiktok": 436203509,
   "youtube": 436203568,
   "instagram": 436203609
+ },
+ "salida_v2": {
+  "mp4": "lote-2026-11-30/veinte-dientes-419-v2.mp4",
+  "sha256": "6a16e038e8b07f7cb06189d9b38f5c08bb7d867cca62d87a59b0192cfe0fae85",
+  "bytes": 8863044
+ },
+ "voz_v2": {
+  "audio": "fabrica/cola/2026-12/audio/veinte-dientes-419-v2.mp3",
+  "palabras": "fabrica/cola/2026-12/audio/veinte-dientes-419-v2.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 128
  }
 }

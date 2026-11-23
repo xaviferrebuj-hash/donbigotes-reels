@@ -3,7 +3,7 @@
  "fecha": "2026-12-01T20:00:00+01:00",
  "variante": "es",
  "plantilla": "ilustraciones",
- "estado": "programado",
+ "estado": "aprobado",
  "formato": "Misión Sonrisa",
  "serie": "Misión Sonrisa",
  "tecnica": "base + enlace en pantalla (semana de control)",
@@ -11,8 +11,8 @@
   "Dos minutos de cepillo se hacen eternos cuando tienes seis años.",
   "Por eso yo los cuento con una canción: arriba, abajo, por fuera y por dentro.",
   "Cuando se acaba la canción, se acaba el cepillado.",
-  "Y cada vez que termina, pongo un sello en su diario.",
-  "Busca Don Bigotes en tu tienda de apps…"
+  "Dos minutos, dos veces al día: por la mañana y antes de dormir.",
+  "¿De qué queréis que os hable? Contádmelo en los comentarios."
  ],
  "gancho": "¿Cuánto son dos minutos?",
  "categoria": "La app del Ratoncito Pérez",
@@ -40,13 +40,13 @@
   }
  ],
  "textos": {
-  "tiktok": "¿Cuánto son dos minutos de cepillo? Con seis años, una eternidad. Don Bigotes los cuenta con una canción: arriba, abajo, por fuera y por dentro. Cuando se acaba la canción, se acaba el cepillado. Gratis en la app Don Bigotes. donbigotes.app\n\n#cepillado #dientedeleche #ratoncitoperez #donbigotes",
-  "instagram": "¿Cuánto son dos minutos de cepillo? Con seis años, una eternidad. Don Bigotes los cuenta con una canción: arriba, abajo, por fuera y por dentro. Cuando se acaba la canción, se acaba el cepillado. Gratis en la app Don Bigotes. donbigotes.app\n\n#cepillado #dientedeleche #ratoncitoperez #donbigotes",
+  "tiktok": "¿Cuánto son dos minutos de cepillo? Con seis años, una eternidad. Don Bigotes los cuenta con una canción: arriba, abajo, por fuera y por dentro. Cuando se acaba la canción, se acaba el cepillado. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#cepillado #dientedeleche #ratoncitoperez #donbigotes",
+  "instagram": "¿Cuánto son dos minutos de cepillo? Con seis años, una eternidad. Don Bigotes los cuenta con una canción: arriba, abajo, por fuera y por dentro. Cuando se acaba la canción, se acaba el cepillado. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#cepillado #dientedeleche #ratoncitoperez #donbigotes",
   "youtube_titulo": "Cepillarse los dientes dos minutos: el truco del Ratoncito Pérez",
-  "youtube_descripcion": "¿Cuánto son dos minutos de cepillo? Con seis años, una eternidad. Don Bigotes los cuenta con una canción: arriba, abajo, por fuera y por dentro. Cuando se acaba la canción, se acaba el cepillado. Gratis en la app Don Bigotes.\n\nEl diario de dientes de leche, gratis: https://donbigotes.app/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=dos-minutos&utm_content=es\n\n#cepillado #dientedeleche #ratoncitoperez #donbigotes",
+  "youtube_descripcion": "¿Cuánto son dos minutos de cepillo? Con seis años, una eternidad. Don Bigotes los cuenta con una canción: arriba, abajo, por fuera y por dentro. Cuando se acaba la canción, se acaba el cepillado. ¿De qué queréis que hablemos? Contadlo en los comentarios.\n\nEl diario de dientes de leche, gratis: https://donbigotes.app/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=dos-minutos&utm_content=es\n\n#cepillado #dientedeleche #ratoncitoperez #donbigotes",
   "youtube_para_ninos": false
  },
- "revision_xavi": "aprobado 21-nov 00:22",
+ "revision_xavi": "pendiente (v3, 23-nov)",
  "historial": [
   {
    "estado": "preparado",
@@ -81,19 +81,14 @@
    "fecha": "2026-11-20T23:27:30+00:00",
    "por": "Claude (chat 21-nov)",
    "nota": "TikTok + Short + Reel, 20:00"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-23T10:05:38+00:00",
+   "por": "Xavi (chat 23-nov)",
+   "nota": "v3: sin venta. Cierre que pide comentarios (o seguir, en la serie). Voz nueva. Las publicaciones de Metricool siguen con el v2 hasta que Xavi vea el v3."
   }
  ],
- "voz": {
-  "audio": "fabrica/cola/2026-12/audio/dos-minutos-es.mp3",
-  "palabras": "fabrica/cola/2026-12/audio/dos-minutos-es.json",
-  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
-  "creditos": 126
- },
- "salida": {
-  "mp4": "lote-2026-11-30/dos-minutos-es-v2.mp4",
-  "sha256": "deeb24af5bdca5b46bea922fa21d392404219823aea834e87868f22ca659c8f2",
-  "bytes": 7831095
- },
  "planos_v1": [
   {
    "archivo": "cap02-6.webp",
@@ -125,5 +120,16 @@
   "tiktok": 436203377,
   "youtube": 436203420,
   "instagram": 436203448
+ },
+ "salida_v2": {
+  "mp4": "lote-2026-11-30/dos-minutos-es-v2.mp4",
+  "sha256": "deeb24af5bdca5b46bea922fa21d392404219823aea834e87868f22ca659c8f2",
+  "bytes": 7831095
+ },
+ "voz_v2": {
+  "audio": "fabrica/cola/2026-12/audio/dos-minutos-es-v2.mp3",
+  "palabras": "fabrica/cola/2026-12/audio/dos-minutos-es-v2.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 126
  }
 }
