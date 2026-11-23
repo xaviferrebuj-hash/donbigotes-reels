@@ -264,7 +264,10 @@ class Montaje:
                 self.texto_borde(d, (W // 2, 322), enlace, F_ENLACE, AMARILLO, borde=8)
             else:
                 self.texto_borde(d, (W // 2, 240), 'Don Bigotes', F_TITULO, CREMA, borde=9)
-            self.texto_borde(d, (W // 2, 1460), self.p['categoria'], F_MARCA, CREMA, borde=6)
+            # "categoria" (opcional): rótulo bajo el personaje en el cierre. Desde el 23-nov-2026
+            # (decisión de Xavi) las piezas nuevas no lo llevan: sin campo, no se dibuja.
+            if self.p.get('categoria'):
+                self.texto_borde(d, (W // 2, 1460), self.p['categoria'], F_MARCA, CREMA, borde=6)
         else:
             self.texto_borde(d, (W // 2, FG_Y + FG_H + 70), enlace or 'Don Bigotes', F_MARCA, CREMA, borde=6)
         self.dibujar_sub(frame, t)

@@ -23,7 +23,7 @@ Este repositorio es **público**: aquí solo entra material publicable. Nada de 
   "slug": "existe", "fecha": "2026-11-03T20:00:00+01:00", "variante": "419",
   "plantilla": "ilustraciones", "estado": "preparado",
   "frases": ["…", "…", "Busca Don Bigotes en tu tienda de apps…"],
-  "gancho": "¿Existe el Ratón Pérez?", "categoria": "La app del Ratón Pérez",
+  "gancho": "¿Existe el Ratón Pérez?",
   "planos": [{"archivo": "cap10-1.webp", "cx": 0.371, "deriva": 0.02}],
   "textos": {"tiktok": "…", "youtube_titulo": "…", "youtube_descripcion": "…", "youtube_para_ninos": false},
   "historial": [{"estado": "aprobado", "fecha": "…", "por": "Xavi"}]
@@ -34,6 +34,7 @@ Este repositorio es **público**: aquí solo entra material publicable. Nada de 
 - `voz`: la escribe la fábrica (audio + palabras con tiempos). Si una pieza ya la trae, no se genera otra.
 - `revisar`: la fábrica lo añade si whisper no oye exactamente el guion o si se acabó el tope de créditos.
 - `enlace` (opcional, p. ej. `"donbigotes.app"`): la dirección de la web va siempre en pantalla (bajo la ilustración y, en amarillo, en el cierre) y el gancho se ajusta al ancho en una o dos líneas (`\n` fuerza el corte). Sin `enlace`, el vídeo sale idéntico al de antes (lo comprueba `--prueba`).
+- `categoria` (opcional): rótulo bajo Don Bigotes en el cierre. **Desde el 23-nov-2026 las piezas nuevas no lo llevan** (decisión de Xavi: los vídeos no venden la app). Las piezas antiguas lo conservan y salen idénticas.
 - `textos.instagram`: texto del Reel. `serie` y `tecnica`: a qué serie pertenece la pieza y qué técnica visual prueba esa semana.
 - `revision_xavi`: `pendiente` hasta que Xavi ve el vídeo y da el OK; solo entonces se programa.
 
@@ -41,6 +42,7 @@ Este repositorio es **público**: aquí solo entra material publicable. Nada de 
 
 - 5 vídeos por semana (lunes a viernes, 20:00), en TikTok, Short de YouTube y Reel de Instagram. Metricool es de pago (Starter 5): no hay cupo mensual.
 - Xavi ve cada vídeo **antes** de programarlo. «Renderizado» no se programa: hace falta su OK al vídeo. La tarea de los martes que programaba sola está desactivada.
+- Desde el 23-nov-2026: vídeos educativos, de consejos o curiosidades; nada de vender la app. El cierre pide comentarios («¿De qué quieren que les hable? Cuéntenmelo en los comentarios.» / «¿De qué queréis que os hable? Contádmelo en los comentarios.»), o seguir en las series. Sin `categoria`.
 - Todas las piezas nuevas llevan `enlace`. Cada semana se prueba una técnica visual distinta y se compara con la anterior.
 
 ## Reglas que aplica
