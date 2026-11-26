@@ -1,96 +1,106 @@
 {
- "slug": "otros-paises",
- "fecha": "2026-11-24T20:00:00+01:00",
- "variante": "es",
- "plantilla": "ilustraciones",
- "estado": "programado",
- "formato": "tradiciones en otros países",
- "frases": [
-  "No en todas partes me encargo yo de los dientes.",
-  "En Francia va mi prima, la Petite Souris, y en Inglaterra, un hada.",
-  "En Grecia, el diente se lanza al tejado para que salga uno fuerte.",
-  "Y en las casas donde se habla español, paso yo.",
-  "Busca Don Bigotes en tu tienda de apps…"
- ],
- "gancho": "¿Y fuera de España, quién va?",
- "categoria": "La app del Ratoncito Pérez",
- "planos": [
-  {
-   "archivo": "cap09-4.webp",
-   "cx": 0.5,
-   "deriva": 0.03
+  "slug": "otros-paises",
+  "fecha": "2026-11-24T20:00:00+01:00",
+  "variante": "es",
+  "plantilla": "ilustraciones",
+  "estado": "publicado",
+  "formato": "tradiciones en otros países",
+  "frases": [
+    "No en todas partes me encargo yo de los dientes.",
+    "En Francia va mi prima, la Petite Souris, y en Inglaterra, un hada.",
+    "En Grecia, el diente se lanza al tejado para que salga uno fuerte.",
+    "Y en las casas donde se habla español, paso yo.",
+    "Busca Don Bigotes en tu tienda de apps…"
+  ],
+  "gancho": "¿Y fuera de España, quién va?",
+  "categoria": "La app del Ratoncito Pérez",
+  "planos": [
+    {
+      "archivo": "cap09-4.webp",
+      "cx": 0.5,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "cap09-1.webp",
+      "cx": 0.45,
+      "deriva": 0.04
+    },
+    {
+      "archivo": "cap02-1.webp",
+      "cx": 0.37,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "cap04-5.webp",
+      "cx": 0.55,
+      "deriva": 0.04
+    }
+  ],
+  "textos": {
+    "tiktok": "¿Quién recoge los dientes fuera de España? En Francia, la Petite Souris; en Inglaterra, un hada; en Grecia, el diente se lanza al tejado para que salga uno fuerte. Y en las casas donde se habla español, pasa el Ratoncito Pérez. Busca Don Bigotes en tu tienda de apps.\n\n#ratoncitoperez #dientedeleche #tradiciones #donbigotes",
+    "youtube_titulo": "Ratoncito Pérez: quién recoge los dientes en otros países",
+    "youtube_descripcion": "¿Quién recoge los dientes fuera de España? En Francia, la Petite Souris; en Inglaterra, un hada; en Grecia, el diente se lanza al tejado para que salga uno fuerte. Y en las casas donde se habla español, pasa el Ratoncito Pérez. Busca Don Bigotes en tu tienda de apps.\n\nDe dónde viene el Ratoncito Pérez y su cuento: https://donbigotes.app/historia-raton-perez/?utm_source=youtube&utm_medium=social&utm_campaign=otros-paises&utm_content=es\n\n#ratoncitoperez #dientedeleche #tradiciones #donbigotes",
+    "youtube_para_ninos": false
   },
-  {
-   "archivo": "cap09-1.webp",
-   "cx": 0.45,
-   "deriva": 0.04
+  "historial": [
+    {
+      "estado": "preparado",
+      "fecha": "2026-10-25T10:05:00+01:00",
+      "por": "Claude (tarea mensual)"
+    },
+    {
+      "estado": "aprobado",
+      "fecha": "2026-10-26T21:39:00+01:00",
+      "por": "Xavi"
+    },
+    {
+      "estado": "renderizado",
+      "fecha": "2026-10-26T20:44:22+00:00",
+      "por": "fábrica"
+    },
+    {
+      "estado": "programado",
+      "fecha": "2026-11-17T09:48:20+01:00",
+      "por": "Claude (tarea del martes)"
+    },
+    {
+      "estado": "programado",
+      "fecha": "2026-11-20T20:58:13+00:00",
+      "por": "Claude (chat 20-nov)",
+      "nota": "Rehecho con OK de Xavi: título cortado arreglado y donbigotes.app en pantalla. Misma voz (0 créditos). Vídeo cambiado en Metricool el 20-nov 22:00 (ids nuevos 436081347 y 436081387); comprobado que las copias de Metricool son el v2 (sha256 d85f75e9…)."
+    },
+    {
+      "estado": "publicado",
+      "fecha": "2026-11-26T09:53:17+01:00",
+      "por": "Claude (tarea del jueves)",
+      "nota": "Metricool: PUBLISHED en TikTok y YouTube, con URL pública"
+    }
+  ],
+  "voz": {
+    "audio": "fabrica/cola/2026-11/audio/otros-paises-es.mp3",
+    "palabras": "fabrica/cola/2026-11/audio/otros-paises-es.json",
+    "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+    "creditos": 119
   },
-  {
-   "archivo": "cap02-1.webp",
-   "cx": 0.37,
-   "deriva": 0.03
+  "salida": {
+    "mp4": "lote-2026-11-23/otros-paises-es-v2.mp4",
+    "sha256": "d85f75e9e6d5bdd95dabce2f69a3b6ac8cec26ff82d90f622c5ed992d4ca2841",
+    "bytes": 5297138
   },
-  {
-   "archivo": "cap04-5.webp",
-   "cx": 0.55,
-   "deriva": 0.04
+  "metricool": {
+    "tiktok": 436081347,
+    "youtube": 436081387,
+    "uuid_tiktok": "1881189014462549228",
+    "uuid_youtube": "4969622261954593716"
+  },
+  "enlace": "donbigotes.app",
+  "salida_anterior": {
+    "mp4": "lote-2026-11-23/otros-paises-es.mp4",
+    "sha256": "bb3c6ae34eab7170fe6fdb6cd3556f8c76df2d926e5074c084bb78e3495c0923",
+    "bytes": 4477461
+  },
+  "publicado": {
+    "tiktok": "https://www.tiktok.com/@donbigotes.app/video/7711816100299738390",
+    "youtube": "https://www.youtube.com/shorts/PzTn08DW3wM"
   }
- ],
- "textos": {
-  "tiktok": "¿Quién recoge los dientes fuera de España? En Francia, la Petite Souris; en Inglaterra, un hada; en Grecia, el diente se lanza al tejado para que salga uno fuerte. Y en las casas donde se habla español, pasa el Ratoncito Pérez. Busca Don Bigotes en tu tienda de apps.\n\n#ratoncitoperez #dientedeleche #tradiciones #donbigotes",
-  "youtube_titulo": "Ratoncito Pérez: quién recoge los dientes en otros países",
-  "youtube_descripcion": "¿Quién recoge los dientes fuera de España? En Francia, la Petite Souris; en Inglaterra, un hada; en Grecia, el diente se lanza al tejado para que salga uno fuerte. Y en las casas donde se habla español, pasa el Ratoncito Pérez. Busca Don Bigotes en tu tienda de apps.\n\nDe dónde viene el Ratoncito Pérez y su cuento: https://donbigotes.app/historia-raton-perez/?utm_source=youtube&utm_medium=social&utm_campaign=otros-paises&utm_content=es\n\n#ratoncitoperez #dientedeleche #tradiciones #donbigotes",
-  "youtube_para_ninos": false
- },
- "historial": [
-  {
-   "estado": "preparado",
-   "fecha": "2026-10-25T10:05:00+01:00",
-   "por": "Claude (tarea mensual)"
-  },
-  {
-   "estado": "aprobado",
-   "fecha": "2026-10-26T21:39:00+01:00",
-   "por": "Xavi"
-  },
-  {
-   "estado": "renderizado",
-   "fecha": "2026-10-26T20:44:22+00:00",
-   "por": "fábrica"
-  },
-  {
-   "estado": "programado",
-   "fecha": "2026-11-17T09:48:20+01:00",
-   "por": "Claude (tarea del martes)"
-  },
-  {
-   "estado": "programado",
-   "fecha": "2026-11-20T20:58:13+00:00",
-   "por": "Claude (chat 20-nov)",
-   "nota": "Rehecho con OK de Xavi: título cortado arreglado y donbigotes.app en pantalla. Misma voz (0 créditos). Vídeo cambiado en Metricool el 20-nov 22:00 (ids nuevos 436081347 y 436081387); comprobado que las copias de Metricool son el v2 (sha256 d85f75e9…)."
-  }
- ],
- "voz": {
-  "audio": "fabrica/cola/2026-11/audio/otros-paises-es.mp3",
-  "palabras": "fabrica/cola/2026-11/audio/otros-paises-es.json",
-  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
-  "creditos": 119
- },
- "salida": {
-  "mp4": "lote-2026-11-23/otros-paises-es-v2.mp4",
-  "sha256": "d85f75e9e6d5bdd95dabce2f69a3b6ac8cec26ff82d90f622c5ed992d4ca2841",
-  "bytes": 5297138
- },
- "metricool": {
-  "tiktok": 436081347,
-  "youtube": 436081387,
-  "uuid_tiktok": "1881189014462549228",
-  "uuid_youtube": "4969622261954593716"
- },
- "enlace": "donbigotes.app",
- "salida_anterior": {
-  "mp4": "lote-2026-11-23/otros-paises-es.mp4",
-  "sha256": "bb3c6ae34eab7170fe6fdb6cd3556f8c76df2d926e5074c084bb78e3495c0923",
-  "bytes": 4477461
- }
 }
