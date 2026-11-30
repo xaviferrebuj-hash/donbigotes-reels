@@ -3,7 +3,7 @@
  "fecha": "2026-12-07T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "renderizado",
+ "estado": "programado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "S2: apertura «golpe» (zoom y gancho con rebote en el primer segundo)",
@@ -47,7 +47,7 @@
   "youtube_para_ninos": false
  },
  "fuentes": "Dejar que caiga solo y consultar al odontopediatra si el definitivo sale y el de leche sigue: Guía Infantil (revisado por odontopediatra), Colgate. «Semanas enteras» es redacción propia. Leídas el 30-nov-2026.",
- "revision_xavi": "pendiente",
+ "revision_xavi": "aprobado 30-nov 15:00 («ok a los videos»)",
  "historial": [
   {
    "estado": "preparado",
@@ -64,6 +64,18 @@
    "estado": "renderizado",
    "fecha": "2026-11-30T12:51:43+00:00",
    "por": "fábrica"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-11-30T15:00:00+01:00",
+   "por": "Xavi",
+   "nota": "vio el vídeo en el chat: «ok a los videos»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-11-30T15:01:00+01:00",
+   "por": "Claude (chat 30-nov)",
+   "nota": "TikTok + Short + Reel, 20:00; vídeo por URL raw fijada a 091d512"
   }
  ],
  "voz": {
@@ -76,5 +88,10 @@
   "mp4": "lote-2026-12-07/se-mueve-no-cae-419.mp4",
   "sha256": "cdd4590e077a26cfff61624946823de9888c4541399af0df07973c115857fa10",
   "bytes": 6796198
+ },
+ "metricool": {
+  "tiktok": 447792604,
+  "youtube": 447793290,
+  "instagram": 447793325
  }
 }
