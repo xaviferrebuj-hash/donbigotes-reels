@@ -1,0 +1,64 @@
+{
+ "slug": "se-mueve-no-cae",
+ "fecha": "2026-12-07T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "ilustraciones",
+ "estado": "aprobado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "tecnica": "S2: apertura «golpe» (zoom y gancho con rebote en el primer segundo)",
+ "apertura": "golpe",
+ "frases": [
+  "Hay dientes que se mueven semanas enteras antes de decidirse a caer.",
+  "No hace falta tirar de él: cuando está listo, sale casi solo y sin dolor.",
+  "Que lo mueva con la lengua o con las manos limpias, sin prisa.",
+  "Y si el diente nuevo ya asoma por detrás y el de leche sigue en su sitio, que lo vea el dentista.",
+  "¿De qué quieren que les hable? Cuéntenmelo en los comentarios."
+ ],
+ "gancho": "¿Se le mueve y no se cae?",
+ "enlace": "donbigotes.app",
+ "planos": [
+  {
+   "archivo": "banco-diente-lupa.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-zapateria-diente.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-bano-moneda.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-muela-linterna.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  }
+ ],
+ "textos": {
+  "tiktok": "¿Se le mueve el diente y no se cae? Es normal: algunos tardan semanas. No hace falta tirar de él; cuando está listo, sale casi solo. Si el diente nuevo ya asoma por detrás y el de leche sigue ahí, que lo vea el dentista. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "instagram": "¿Se le mueve el diente y no se cae? Es normal: algunos tardan semanas. No hace falta tirar de él; cuando está listo, sale casi solo. Si el diente nuevo ya asoma por detrás y el de leche sigue ahí, que lo vea el dentista. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "youtube_titulo": "Diente de leche que se mueve y no se cae: qué hacer",
+  "youtube_descripcion": "¿Se le mueve el diente y no se cae? Es normal: algunos tardan semanas. No hace falta tirar de él; cuando está listo, sale casi solo. Si el diente nuevo ya asoma por detrás y el de leche sigue ahí, que lo vea el dentista. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nEl primer diente: qué hacer y qué decir: https://donbigotes.app/es-419/primer-diente/?utm_source=youtube&utm_medium=social&utm_campaign=se-mueve-no-cae&utm_content=419\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "youtube_para_ninos": false
+ },
+ "fuentes": "Dejar que caiga solo y consultar al odontopediatra si el definitivo sale y el de leche sigue: Guía Infantil (revisado por odontopediatra), Colgate. «Semanas enteras» es redacción propia. Leídas el 30-nov-2026.",
+ "revision_xavi": "pendiente",
+ "historial": [
+  {
+   "estado": "preparado",
+   "fecha": "2026-11-30T13:20:00+01:00",
+   "por": "Claude (reunión 4, chat del 30-nov)"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-30T13:24:00+01:00",
+   "por": "Xavi (chat 30-nov)",
+   "nota": "OK a los guiones del 7-11 dic y a la línea (sin producto); ve el vídeo en el chat antes de programar"
+  }
+ ]
+}

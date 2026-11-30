@@ -1,0 +1,64 @@
+{
+ "slug": "primer-dentista",
+ "fecha": "2026-12-08T20:00:00+01:00",
+ "variante": "es",
+ "plantilla": "ilustraciones",
+ "estado": "aprobado",
+ "formato": "Misión Sonrisa",
+ "serie": "Misión Sonrisa",
+ "tecnica": "S2: apertura «golpe» (zoom y gancho con rebote en el primer segundo)",
+ "apertura": "golpe",
+ "frases": [
+  "Muchos padres esperan al primer diente caído para ir al dentista, y es bastante tarde.",
+  "Los odontopediatras recomiendan la primera visita antes de cumplir el primer año.",
+  "No es para arreglar nada: es para que os cuenten cómo cuidar esos dientes desde el principio.",
+  "Y para que el dentista sea un sitio conocido, no un susto.",
+  "¿De qué queréis que os hable? Contádmelo en los comentarios."
+ ],
+ "gancho": "¿Cuándo toca el primer dentista?",
+ "enlace": "donbigotes.app",
+ "planos": [
+  {
+   "archivo": "banco-dentista-puerta.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-dentista-vela.webp",
+   "cx": 0.55,
+   "deriva": 0.01
+  },
+  {
+   "archivo": "banco-dentista-charla.webp",
+   "cx": 0.5,
+   "deriva": 0.02
+  },
+  {
+   "archivo": "banco-dentista-espejito.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  }
+ ],
+ "textos": {
+  "tiktok": "¿Cuándo toca la primera visita al dentista? Antes de lo que parece: los odontopediatras la recomiendan durante el primer año de vida. No es para arreglar nada, es para aprender a cuidar esos dientes desde el principio. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#dientedeleche #odontopediatria #crianza #donbigotes",
+  "instagram": "¿Cuándo toca la primera visita al dentista? Antes de lo que parece: los odontopediatras la recomiendan durante el primer año de vida. No es para arreglar nada, es para aprender a cuidar esos dientes desde el principio. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#dientedeleche #odontopediatria #crianza #donbigotes",
+  "youtube_titulo": "Primera visita al dentista de un niño: cuándo llevarlo",
+  "youtube_descripcion": "¿Cuándo toca la primera visita al dentista? Antes de lo que parece: los odontopediatras la recomiendan durante el primer año de vida. No es para arreglar nada, es para aprender a cuidar esos dientes desde el principio. ¿De qué queréis que hablemos? Contadlo en los comentarios.\n\nEl diario de dientes de leche, gratis: https://donbigotes.app/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=primer-dentista&utm_content=es\n\n#dientedeleche #odontopediatria #crianza #donbigotes",
+  "youtube_para_ninos": false
+ },
+ "fuentes": "Primera visita en el primer año de vida: recomendaciones SEOP y AEP para padres (aeped.es, punto 10), SEOP 2022 (Prevención de la caries de la primera infancia), COEM. Leídas el 30-nov-2026.",
+ "revision_xavi": "pendiente",
+ "historial": [
+  {
+   "estado": "preparado",
+   "fecha": "2026-11-30T13:20:00+01:00",
+   "por": "Claude (reunión 4, chat del 30-nov)"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-30T13:24:00+01:00",
+   "por": "Xavi (chat 30-nov)",
+   "nota": "OK a los guiones del 7-11 dic y a la línea (sin producto); ve el vídeo en el chat antes de programar"
+  }
+ ]
+}
