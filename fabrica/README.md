@@ -36,6 +36,7 @@ Este repositorio es **público**: aquí solo entra material publicable. Nada de 
 - `enlace` (opcional, p. ej. `"donbigotes.app"`): la dirección de la web va siempre en pantalla (bajo la ilustración y, en amarillo, en el cierre) y el gancho se ajusta al ancho en una o dos líneas (`\n` fuerza el corte). Sin `enlace`, el vídeo sale idéntico al de antes (lo comprueba `--prueba`).
 - `categoria` (opcional): rótulo bajo Don Bigotes en el cierre. **Desde el 23-nov-2026 las piezas nuevas no lo llevan** (decisión de Xavi: los vídeos no venden la app). Las piezas antiguas lo conservan y salen idénticas.
 - `textos.instagram`: texto del Reel. `serie` y `tecnica`: a qué serie pertenece la pieza y qué técnica visual prueba esa semana.
+- `apertura` (opcional): `"golpe"` es la técnica S2 (semana del 7-dic-2026): el primer plano entra con un empujón de zoom que se asienta en 0,9 s y el gancho aparece de golpe, con un pequeño rebote, en vez de fundirse. Sin el campo, el vídeo sale idéntico al de antes.
 - `revision_xavi`: `pendiente` hasta que Xavi ve el vídeo y da el OK; solo entonces se programa.
 
 ## Régimen desde el 20-nov-2026 (decisión de Xavi)

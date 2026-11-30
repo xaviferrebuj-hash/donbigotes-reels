@@ -1,0 +1,63 @@
+{
+ "slug": "le-dejo-mas",
+ "fecha": "2026-12-09T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "ilustraciones",
+ "estado": "aprobado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "tecnica": "S2: apertura «golpe» (zoom y gancho con rebote en el primer segundo)",
+ "apertura": "golpe",
+ "frases": [
+  "Tarde o temprano llega la pregunta: por qué a su amigo le dejé más.",
+  "La verdad es que no llevo la misma bolsa a todas las casas.",
+  "Cada familia tiene su costumbre, y yo la respeto.",
+  "Lo que dejo siempre es lo mismo: la prueba de que pasé por ahí.",
+  "¿De qué quieren que les hable? Cuéntenmelo en los comentarios."
+ ],
+ "gancho": "¿Por qué a su amigo le dejó más?",
+ "enlace": "donbigotes.app",
+ "planos": [
+  {
+   "archivo": "banco-zaguan-moneda.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-barca-moneda.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-tahona-pan.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-callejon-carta.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  }
+ ],
+ "textos": {
+  "tiktok": "¿Por qué a su amigo el Ratón Pérez le dejó más? Porque no lleva la misma bolsa a todas las casas: cada familia tiene su costumbre, y él la respeta. Lo que deja siempre es la prueba de que pasó por ahí. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "instagram": "¿Por qué a su amigo el Ratón Pérez le dejó más? Porque no lleva la misma bolsa a todas las casas: cada familia tiene su costumbre, y él la respeta. Lo que deja siempre es la prueba de que pasó por ahí. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "youtube_titulo": "¿Por qué el Ratón Pérez le deja más dinero a otros niños? Qué responder",
+  "youtube_descripcion": "¿Por qué a su amigo el Ratón Pérez le dejó más? Porque no lleva la misma bolsa a todas las casas: cada familia tiene su costumbre, y él la respeta. Lo que deja siempre es la prueba de que pasó por ahí. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nLa carta del Ratón Pérez con su nombre, para imprimir: https://donbigotes.app/es-419/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=le-dejo-mas&utm_content=419\n\n#ratonperez #dientedeleche #crianza #donbigotes",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "pendiente",
+ "historial": [
+  {
+   "estado": "preparado",
+   "fecha": "2026-11-30T13:20:00+01:00",
+   "por": "Claude (reunión 4, chat del 30-nov)"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-30T13:24:00+01:00",
+   "por": "Xavi (chat 30-nov)",
+   "nota": "OK a los guiones del 7-11 dic y a la línea (sin producto); ve el vídeo en el chat antes de programar"
+  }
+ ]
+}

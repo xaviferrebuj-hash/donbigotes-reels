@@ -1,0 +1,64 @@
+{
+ "slug": "hasta-cuando-ayudo",
+ "fecha": "2026-12-11T20:00:00+01:00",
+ "variante": "es",
+ "plantilla": "ilustraciones",
+ "estado": "aprobado",
+ "formato": "Misión Sonrisa",
+ "serie": "Misión Sonrisa",
+ "tecnica": "S2: apertura «golpe» (zoom y gancho con rebote en el primer segundo)",
+ "apertura": "golpe",
+ "frases": [
+  "Con cinco años ya quieren cepillarse solos, y está muy bien que lo intenten.",
+  "Pero hasta los siete u ocho años las manos todavía no llegan a todos los rincones.",
+  "El truco: primero se cepilla solo, y después repasa un adulto.",
+  "Sobre todo por la noche, que es el cepillado que más cuenta.",
+  "¿De qué queréis que os hable? Contádmelo en los comentarios."
+ ],
+ "gancho": "¿Hasta cuándo le ayudo a cepillarse?",
+ "enlace": "donbigotes.app",
+ "planos": [
+  {
+   "archivo": "banco-lavadero-cepillo.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-taller-cuenco.webp",
+   "cx": 0.52,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-patio-cepillo.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-quiosco-lacre.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  }
+ ],
+ "textos": {
+  "tiktok": "¿Hasta cuándo hay que ayudarle a cepillarse? Hasta los siete u ocho años: antes, las manos no llegan a todos los rincones. El truco es que primero se cepille solo y después repase un adulto, sobre todo por la noche. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#cepillado #dientedeleche #crianza #donbigotes",
+  "instagram": "¿Hasta cuándo hay que ayudarle a cepillarse? Hasta los siete u ocho años: antes, las manos no llegan a todos los rincones. El truco es que primero se cepille solo y después repase un adulto, sobre todo por la noche. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#cepillado #dientedeleche #crianza #donbigotes",
+  "youtube_titulo": "¿Hasta qué edad hay que ayudar a los niños a cepillarse los dientes?",
+  "youtube_descripcion": "¿Hasta cuándo hay que ayudarle a cepillarse? Hasta los siete u ocho años: antes, las manos no llegan a todos los rincones. El truco es que primero se cepille solo y después repase un adulto, sobre todo por la noche. ¿De qué queréis que hablemos? Contadlo en los comentarios.\n\nEl diario de dientes de leche, gratis: https://donbigotes.app/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=hasta-cuando-ayudo&utm_content=es\n\n#cepillado #dientedeleche #crianza #donbigotes",
+  "youtube_para_ninos": false
+ },
+ "fuentes": "Ayuda de un adulto hasta los 7-8 años: SEOP 2019 (Limpieza de la boca del bebé 0-3 años), Consumer, HealthyChildren (AAP). Leídas el 30-nov-2026.",
+ "revision_xavi": "pendiente",
+ "historial": [
+  {
+   "estado": "preparado",
+   "fecha": "2026-11-30T13:20:00+01:00",
+   "por": "Claude (reunión 4, chat del 30-nov)"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-30T13:24:00+01:00",
+   "por": "Xavi (chat 30-nov)",
+   "nota": "OK a los guiones del 7-11 dic y a la línea (sin producto); ve el vídeo en el chat antes de programar"
+  }
+ ]
+}

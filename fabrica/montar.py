@@ -26,6 +26,12 @@ BORDE = (20, 14, 30)
 FG_Y, FG_H = 560, 820
 XF = 0.35  # fundido entre planos (s)
 COLA_FINAL = 3.0  # segundos de cierre tras la voz
+GOLPE = 0.9  # duración del empujón de zoom de la apertura "golpe" (s)
+
+
+def suave(x):
+    x = min(max(x, 0.0), 1.0)
+    return 1 - (1 - x) ** 3
 
 
 def fuente(path, size, wght=None):
@@ -174,6 +180,10 @@ class Montaje:
             frame.paste(fg, (x, y), self.redondear(fg, 36))
             return frame
         zoom = 1.0 + 0.07 * p
+        # "apertura": "golpe" (opcional, técnica S2 del 7-dic-2026): el primer plano entra con un
+        # empujón de zoom que se asienta en el primer segundo. Sin el campo, sale idéntico.
+        if i == 0 and self.p.get('apertura') == 'golpe' and t < GOLPE:
+            zoom += 0.10 * (1 - suave(t / GOLPE))
         alto = FG_H * zoom
         s = alto / src.height
         sw = src.width * s
@@ -250,6 +260,12 @@ class Montaje:
             if self.p.get('enlace'):
                 # piezas nuevas: el gancho se ajusta al ancho (hasta 2 líneas; "\n" fuerza el corte)
                 lineas, f = self.gancho_ajustado(d)
+                if self.p.get('apertura') == 'golpe':
+                    # el gancho no se funde: salta a tamaño completo con un pequeño rebote
+                    color = CREMA
+                    e = 0.55 + 0.51 * suave(t / 0.22) if t < 0.22 else 1.06 - 0.06 * suave((t - 0.22) / 0.14)
+                    if abs(e - 1) > 0.004:
+                        f = fuente(REC / 'fuentes/Baloo2.ttf', max(20, round(f.size * e)), 800)
                 ys = [300] if len(lineas) == 1 else [238, 334]
                 for linea, y in zip(lineas, ys):
                     self.texto_borde(d, (W // 2, y), linea, f, color, borde=8)

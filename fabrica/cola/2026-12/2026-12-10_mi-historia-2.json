@@ -1,0 +1,63 @@
+{
+ "slug": "mi-historia-2",
+ "fecha": "2026-12-10T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "ilustraciones",
+ "estado": "aprobado",
+ "formato": "Mi historia",
+ "serie": "Mi historia",
+ "tecnica": "S2: apertura «golpe» (zoom y gancho con rebote en el primer segundo)",
+ "apertura": "golpe",
+ "frases": [
+  "Para entrar en una casa de noche tengo tres reglas.",
+  "No despertar a nadie, no dejarme ver, y no llevarme nada que no sea el diente.",
+  "El chaleco rojo es para que mi prima Clementina me vea desde lejos por los tejados.",
+  "Con esas tres reglas llevo toda la vida entrando en las casas sin que nadie me oiga.",
+  "Síganme para la parte 3."
+ ],
+ "gancho": "Mi historia · Parte 2:\nMis tres reglas",
+ "enlace": "donbigotes.app",
+ "planos": [
+  {
+   "archivo": "cap02-1.webp",
+   "cx": 0.44,
+   "deriva": 0.02
+  },
+  {
+   "archivo": "cap02-2.webp",
+   "cx": 0.47,
+   "deriva": 0.02
+  },
+  {
+   "archivo": "cap02-4.webp",
+   "cx": 0.53,
+   "deriva": 0.02
+  },
+  {
+   "archivo": "cap02-3.webp",
+   "cx": 0.44,
+   "deriva": 0.02
+  }
+ ],
+ "textos": {
+  "tiktok": "Mi historia · Parte 2. Las tres reglas del Ratón Pérez para entrar en una casa: no despertar a nadie, no dejarse ver y no llevarse nada que no sea el diente. ¿Y el chaleco rojo? Para que la prima Clementina lo vea desde lejos. Síguenos para la parte 3. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+  "instagram": "Mi historia · Parte 2. Las tres reglas del Ratón Pérez para entrar en una casa: no despertar a nadie, no dejarse ver y no llevarse nada que no sea el diente. ¿Y el chaleco rojo? Para que la prima Clementina lo vea desde lejos. Síguenos para la parte 3. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+  "youtube_titulo": "Cómo entra el Ratón Pérez sin hacer ruido · Mi historia, parte 2",
+  "youtube_descripcion": "Mi historia · Parte 2. Las tres reglas del Ratón Pérez para entrar en una casa: no despertar a nadie, no dejarse ver y no llevarse nada que no sea el diente. ¿Y el chaleco rojo? Para que la prima Clementina lo vea desde lejos. Síguenos para la parte 3.\n\nLa historia de Don Bigotes, el cuento del Ratón Pérez en 10 capítulos: https://donbigotes.app/es-419/cuento-raton-perez/?utm_source=youtube&utm_medium=social&utm_campaign=mi-historia-2&utm_content=419\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "pendiente",
+ "historial": [
+  {
+   "estado": "preparado",
+   "fecha": "2026-11-30T13:20:00+01:00",
+   "por": "Claude (reunión 4, chat del 30-nov)"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-11-30T13:24:00+01:00",
+   "por": "Xavi (chat 30-nov)",
+   "nota": "OK a los guiones del 7-11 dic y a la línea (sin producto); ve el vídeo en el chat antes de programar. Frase 4 cambiada: ya no menciona la app ni adelanta trama de capítulos de pago"
+  }
+ ]
+}
