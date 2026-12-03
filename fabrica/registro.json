@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:52:36+00:00",
+ "actualizado": "2026-12-03T09:54:10+01:00",
  "eventos": [
   {
    "fecha": "2026-10-22T21:30:39+00:00",
@@ -223,6 +223,11 @@
    "pieza": "primer-dentista",
    "estado": "renderizado",
    "mp4": "lote-2026-12-07/primer-dentista-es.mp4"
+  },
+  {
+   "fecha": "2026-12-03T09:54:10+01:00",
+   "tipo": "comprobacion_jueves",
+   "resumen": "Publicados (PUBLISHED en Metricool, TikTok+YouTube+IG): no-paso-anoche (30-nov), dos-minutos (1-dic), veinte-dientes (2-dic). 7 piezas programadas 3-11-dic, 21 publicaciones PENDING con ids correctos y ajustes bien (TikTok title=text, isAigc, commercialContentOwnBrand; YouTube short, IA, madeForKids false; IG Reel isAiGenerated). Sin errores. Nada programado del 14 al 24-dic: faltan guiones de las semanas del 14 y 21-dic."
   }
  ]
 }

@@ -3,7 +3,7 @@
  "fecha": "2026-11-30T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "programado",
+ "estado": "publicado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "base + enlace en pantalla (semana de control)",
@@ -104,6 +104,12 @@
    "fecha": "2026-11-23T10:17:59+00:00",
    "por": "Claude (chat 23-nov)",
    "nota": "v3 en Metricool: vídeo y texto cambiados en TikTok, Short y Reel; mismas fechas, 20:00"
+  },
+  {
+   "estado": "publicado",
+   "fecha": "2026-12-03T09:54:10+01:00",
+   "por": "Claude (tarea del jueves)",
+   "nota": "Metricool: PUBLISHED en TikTok, YouTube e Instagram, con URL pública"
   }
  ],
  "planos_v1": [
@@ -159,5 +165,10 @@
   "mp4": "lote-2026-11-30/no-paso-anoche-419.mp4",
   "sha256": "eee9ddf6e033c3746110bac90b3d6984a2a61539ca2fd754e415ce1aa5858867",
   "bytes": 7466020
+ },
+ "publicado": {
+  "tiktok": "https://www.tiktok.com/@donbigotes.app/video/7714041985044139286",
+  "youtube": "https://www.youtube.com/shorts/EVSW6fT38KM",
+  "instagram": "https://www.instagram.com/reel/DgYHHEpovO3/"
  }
 }
