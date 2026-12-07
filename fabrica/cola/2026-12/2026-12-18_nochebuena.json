@@ -1,0 +1,63 @@
+{
+ "slug": "nochebuena",
+ "fecha": "2026-12-18T20:00:00+01:00",
+ "variante": "es",
+ "plantilla": "ilustraciones",
+ "estado": "aprobado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
+ "apertura": "golpe",
+ "frases": [
+  "Hay dientes que eligen caerse justo en Nochebuena.",
+  "Esa noche hay mucho tráfico en los tejados, pero cada uno va a lo suyo.",
+  "Ellos, al árbol. Yo, a la almohada.",
+  "Así que el diente, donde siempre, que paso igual.",
+  "¿De qué queréis que os hable? Contádmelo en los comentarios."
+ ],
+ "gancho": "¿Y si se le cae\nen Nochebuena?",
+ "enlace": "donbigotes.app",
+ "planos": [
+  {
+   "archivo": "banco-tejados-navidad.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-tejados-farol.webp",
+   "cx": 0.32,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-joyero-a.webp",
+   "cx": 0.45,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-dentista-espejito.webp",
+   "cx": 0.5,
+   "deriva": 0.03
+  }
+ ],
+ "textos": {
+  "tiktok": "¿Y si se le cae un diente en Nochebuena? Esa noche hay mucho tráfico en los tejados, pero cada uno va a lo suyo: ellos, al árbol; el Ratoncito Pérez, a la almohada. El diente, donde siempre. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#ratoncitoperez #nochebuena #dientedeleche #donbigotes",
+  "instagram": "¿Y si se le cae un diente en Nochebuena? Esa noche hay mucho tráfico en los tejados, pero cada uno va a lo suyo: ellos, al árbol; el Ratoncito Pérez, a la almohada. El diente, donde siempre. ¿De qué queréis que hablemos? Contadlo en los comentarios. donbigotes.app\n\n#ratoncitoperez #nochebuena #dientedeleche #donbigotes",
+  "youtube_titulo": "¿Viene el Ratoncito Pérez en Nochebuena?",
+  "youtube_descripcion": "¿Y si se le cae un diente en Nochebuena? Esa noche hay mucho tráfico en los tejados, pero cada uno va a lo suyo: ellos, al árbol; el Ratoncito Pérez, a la almohada. El diente, donde siempre. ¿De qué queréis que hablemos? Contadlo en los comentarios.\n\nLa carta del Ratoncito Pérez con su nombre, para imprimir: https://donbigotes.app/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=nochebuena&utm_content=es\n\n#ratoncitoperez #nochebuena #dientedeleche #donbigotes",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "pendiente",
+ "historial": [
+  {
+   "estado": "preparado",
+   "fecha": "2026-12-07T11:55:00+01:00",
+   "por": "Claude (reunión 5, chat del 7-dic)"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-07T11:52:00+01:00",
+   "por": "Xavi (chat 7-dic)",
+   "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+  }
+ ]
+}

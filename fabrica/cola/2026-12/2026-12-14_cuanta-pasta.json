@@ -1,0 +1,63 @@
+{
+ "slug": "cuanta-pasta",
+ "fecha": "2026-12-14T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "ilustraciones",
+ "estado": "aprobado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
+ "apertura": "golpe",
+ "frases": [
+  "Muchos papás me preguntan si por el primer diente tengo que dejar más.",
+  "El primero es especial, así que esa noche suelo dejar algo que se guarde: una moneda distinta, o una carta.",
+  "Los demás dientes van todos igual, para que no haya cuentas ni comparaciones.",
+  "Lo que se recuerda de mayor no es cuánto había, sino que alguien pasó.",
+  "¿De qué quieren que les hable? Cuéntenmelo en los comentarios."
+ ],
+ "gancho": "¿Más por el primer diente?",
+ "enlace": "donbigotes.app",
+ "planos": [
+  {
+   "archivo": "banco-piano-moneda.webp",
+   "cx": 0.45,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-moneda-carta.webp",
+   "cx": 0.55,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-zaguan-moneda.webp",
+   "cx": 0.55,
+   "deriva": 0.03
+  },
+  {
+   "archivo": "banco-joyero-b.webp",
+   "cx": 0.45,
+   "deriva": 0.03
+  }
+ ],
+ "textos": {
+  "tiktok": "¿Hay que dejar más por el primer diente? El primero es especial: esa noche el Ratón Pérez deja algo que se guarde, una moneda distinta o una carta. Los demás van todos igual, para que no haya comparaciones. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #primerdiente #crianza #donbigotes",
+  "instagram": "¿Hay que dejar más por el primer diente? El primero es especial: esa noche el Ratón Pérez deja algo que se guarde, una moneda distinta o una carta. Los demás van todos igual, para que no haya comparaciones. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #primerdiente #crianza #donbigotes",
+  "youtube_titulo": "Primer diente: ¿el Ratón Pérez deja más dinero?",
+  "youtube_descripcion": "¿Hay que dejar más por el primer diente? El primero es especial: esa noche el Ratón Pérez deja algo que se guarde, una moneda distinta o una carta. Los demás van todos igual, para que no haya comparaciones. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nEl primer diente: qué hacer y qué decir: https://donbigotes.app/es-419/primer-diente/?utm_source=youtube&utm_medium=social&utm_campaign=cuanta-pasta&utm_content=419\n\n#ratonperez #primerdiente #crianza #donbigotes",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "pendiente",
+ "historial": [
+  {
+   "estado": "preparado",
+   "fecha": "2026-12-07T11:55:00+01:00",
+   "por": "Claude (reunión 5, chat del 7-dic)"
+  },
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-07T11:52:00+01:00",
+   "por": "Xavi (chat 7-dic)",
+   "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+  }
+ ]
+}
