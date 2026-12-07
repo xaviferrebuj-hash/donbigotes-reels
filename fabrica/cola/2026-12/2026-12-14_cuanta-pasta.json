@@ -3,7 +3,7 @@
  "fecha": "2026-12-14T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "renderizado",
+ "estado": "programado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
@@ -46,7 +46,7 @@
   "youtube_descripcion": "¿Hay que dejar más por el primer diente? El primero es especial: esa noche el Ratón Pérez deja algo que se guarde, una moneda distinta o una carta. Los demás van todos igual, para que no haya comparaciones. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nEl primer diente: qué hacer y qué decir: https://donbigotes.app/es-419/primer-diente/?utm_source=youtube&utm_medium=social&utm_campaign=cuanta-pasta&utm_content=419\n\n#ratonperez #primerdiente #crianza #donbigotes",
   "youtube_para_ninos": false
  },
- "revision_xavi": "pendiente",
+ "revision_xavi": "aprobado 7-dic 20:13 («ok se pueden publicar»)",
  "historial": [
   {
    "estado": "preparado",
@@ -63,6 +63,18 @@
    "estado": "renderizado",
    "fecha": "2026-12-07T18:27:02+00:00",
    "por": "fábrica"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-07T20:13:00+01:00",
+   "por": "Xavi",
+   "nota": "vio los vídeos en el chat: «ok se pueden publicar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-07T20:15:00+01:00",
+   "por": "Claude (chat 7-dic)",
+   "nota": "TikTok + Short + Reel, 20:00; vídeo por URL raw fijada a 47d305d"
   }
  ],
  "voz": {
@@ -75,5 +87,10 @@
   "mp4": "lote-2026-12-14/cuanta-pasta-419.mp4",
   "sha256": "0a2672f7196dcfe271e7c034fe9689ab5a36b3ff2b5c66a8379bacee50aac0d8",
   "bytes": 7132180
+ },
+ "metricool": {
+  "tiktok": 458281942,
+  "youtube": 458281969,
+  "instagram": 458281983
  }
 }

@@ -3,7 +3,7 @@
  "fecha": "2026-12-18T20:00:00+01:00",
  "variante": "es",
  "plantilla": "ilustraciones",
- "estado": "renderizado",
+ "estado": "programado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
@@ -46,7 +46,7 @@
   "youtube_descripcion": "¿Y si se le cae un diente en Nochebuena? Esa noche hay mucho tráfico en los tejados, pero cada uno va a lo suyo: ellos, al árbol; el Ratoncito Pérez, a la almohada. El diente, donde siempre. ¿De qué queréis que hablemos? Contadlo en los comentarios.\n\nLa carta del Ratoncito Pérez con su nombre, para imprimir: https://donbigotes.app/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=nochebuena&utm_content=es\n\n#ratoncitoperez #nochebuena #dientedeleche #donbigotes",
   "youtube_para_ninos": false
  },
- "revision_xavi": "pendiente",
+ "revision_xavi": "aprobado 7-dic 20:13 («ok se pueden publicar»)",
  "historial": [
   {
    "estado": "preparado",
@@ -63,6 +63,18 @@
    "estado": "renderizado",
    "fecha": "2026-12-07T18:30:20+00:00",
    "por": "fábrica"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-07T20:13:00+01:00",
+   "por": "Xavi",
+   "nota": "vio los vídeos en el chat: «ok se pueden publicar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-07T20:15:00+01:00",
+   "por": "Claude (chat 7-dic)",
+   "nota": "TikTok + Short (Instagram a 2 por semana, decisión de Claude del 7-dic), 20:00; vídeo por URL raw fijada a 47d305d"
   }
  ],
  "voz": {
@@ -75,5 +87,9 @@
   "mp4": "lote-2026-12-14/nochebuena-es.mp4",
   "sha256": "f4dbbebaf23113422293c1d9ce78d6d05060ebbccf4125964598f5ef615efc50",
   "bytes": 5189758
+ },
+ "metricool": {
+  "tiktok": 458282215,
+  "youtube": 458282237
  }
 }

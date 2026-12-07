@@ -3,7 +3,7 @@
  "fecha": "2026-12-15T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "renderizado",
+ "estado": "programado",
  "formato": "Misión Sonrisa",
  "serie": "Misión Sonrisa",
  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
@@ -46,7 +46,7 @@
   "youtube_descripcion": "Dulces de Navidad y dientes de leche. Al Ratón Pérez le parece muy bien que en diciembre se coman más dulces. Dos consejos: mejor juntos después de comer que un poquito a cada rato, y que el cepillado de antes de dormir no se salte ninguna noche. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nEl diario de dientes de leche: https://donbigotes.app/es-419/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=dulces-navidad&utm_content=419\n\n#navidad #cepillado #dientedeleche #donbigotes",
   "youtube_para_ninos": false
  },
- "revision_xavi": "pendiente",
+ "revision_xavi": "aprobado 7-dic 20:13 («ok se pueden publicar»)",
  "historial": [
   {
    "estado": "preparado",
@@ -63,6 +63,18 @@
    "estado": "renderizado",
    "fecha": "2026-12-07T18:27:56+00:00",
    "por": "fábrica"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-07T20:13:00+01:00",
+   "por": "Xavi",
+   "nota": "vio los vídeos en el chat: «ok se pueden publicar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-07T20:15:00+01:00",
+   "por": "Claude (chat 7-dic)",
+   "nota": "TikTok + Short (Instagram a 2 por semana, decisión de Claude del 7-dic), 20:00; vídeo por URL raw fijada a 47d305d"
   }
  ],
  "fuentes": "Dulces con las comidas, menos perjudiciales que entre horas: AEP, En Familia («Zumos, refrescos y chuches»); SEOP 2022 (alimentación: desaconseja los azúcares entre comidas). Cepillado nocturno: fuentes de la semana del 7-dic. Leídas el 7-dic-2026.",
@@ -76,5 +88,9 @@
   "mp4": "lote-2026-12-14/dulces-navidad-419.mp4",
   "sha256": "068b75bccf08f0c314f0d65c922b4c5e2b0c9750050951ef3652ce90af448fe9",
   "bytes": 8206621
+ },
+ "metricool": {
+  "tiktok": 458282018,
+  "youtube": 458282035
  }
 }
