@@ -3,7 +3,7 @@
  "fecha": "2026-12-17T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "aprobado",
+ "estado": "renderizado",
  "formato": "Mi historia",
  "serie": "Mi historia",
  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
@@ -58,6 +58,22 @@
    "fecha": "2026-12-07T11:52:00+01:00",
    "por": "Xavi (chat 7-dic)",
    "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-07T18:29:36+00:00",
+   "por": "fábrica"
   }
- ]
+ ],
+ "voz": {
+  "audio": "fabrica/cola/2026-12/audio/mi-historia-3-419.mp3",
+  "palabras": "fabrica/cola/2026-12/audio/mi-historia-3-419.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 115
+ },
+ "salida": {
+  "mp4": "lote-2026-12-14/mi-historia-3-419.mp4",
+  "sha256": "d6f3758926263dc1d0dc281608fef1202a01c03a718c09f1b918ae5633ca90d1",
+  "bytes": 4664475
+ }
 }

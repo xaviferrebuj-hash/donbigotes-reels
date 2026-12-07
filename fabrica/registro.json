@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T09:54:10+01:00",
+ "actualizado": "2026-12-07T18:30:20+00:00",
  "eventos": [
   {
    "fecha": "2026-10-22T21:30:39+00:00",
@@ -228,6 +228,36 @@
    "fecha": "2026-12-03T09:54:10+01:00",
    "tipo": "comprobacion_jueves",
    "resumen": "Publicados (PUBLISHED en Metricool, TikTok+YouTube+IG): no-paso-anoche (30-nov), dos-minutos (1-dic), veinte-dientes (2-dic). 7 piezas programadas 3-11-dic, 21 publicaciones PENDING con ids correctos y ajustes bien (TikTok title=text, isAigc, commercialContentOwnBrand; YouTube short, IA, madeForKids false; IG Reel isAiGenerated). Sin errores. Nada programado del 14 al 24-dic: faltan guiones de las semanas del 14 y 21-dic."
+  },
+  {
+   "fecha": "2026-12-07T18:27:02+00:00",
+   "pieza": "cuanta-pasta",
+   "estado": "renderizado",
+   "mp4": "lote-2026-12-14/cuanta-pasta-419.mp4"
+  },
+  {
+   "fecha": "2026-12-07T18:27:56+00:00",
+   "pieza": "dulces-navidad",
+   "estado": "renderizado",
+   "mp4": "lote-2026-12-14/dulces-navidad-419.mp4"
+  },
+  {
+   "fecha": "2026-12-07T18:28:49+00:00",
+   "pieza": "de-viaje",
+   "estado": "renderizado",
+   "mp4": "lote-2026-12-14/de-viaje-419.mp4"
+  },
+  {
+   "fecha": "2026-12-07T18:29:36+00:00",
+   "pieza": "mi-historia-3",
+   "estado": "renderizado",
+   "mp4": "lote-2026-12-14/mi-historia-3-419.mp4"
+  },
+  {
+   "fecha": "2026-12-07T18:30:20+00:00",
+   "pieza": "nochebuena",
+   "estado": "renderizado",
+   "mp4": "lote-2026-12-14/nochebuena-es.mp4"
   }
  ]
 }

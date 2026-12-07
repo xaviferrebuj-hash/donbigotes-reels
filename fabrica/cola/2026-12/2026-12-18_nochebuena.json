@@ -3,7 +3,7 @@
  "fecha": "2026-12-18T20:00:00+01:00",
  "variante": "es",
  "plantilla": "ilustraciones",
- "estado": "aprobado",
+ "estado": "renderizado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
@@ -58,6 +58,22 @@
    "fecha": "2026-12-07T11:52:00+01:00",
    "por": "Xavi (chat 7-dic)",
    "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-07T18:30:20+00:00",
+   "por": "fábrica"
   }
- ]
+ ],
+ "voz": {
+  "audio": "fabrica/cola/2026-12/audio/nochebuena-es.mp3",
+  "palabras": "fabrica/cola/2026-12/audio/nochebuena-es.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 108
+ },
+ "salida": {
+  "mp4": "lote-2026-12-14/nochebuena-es.mp4",
+  "sha256": "f4dbbebaf23113422293c1d9ce78d6d05060ebbccf4125964598f5ef615efc50",
+  "bytes": 5189758
+ }
 }

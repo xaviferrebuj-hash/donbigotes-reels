@@ -3,7 +3,7 @@
  "fecha": "2026-12-14T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "aprobado",
+ "estado": "renderizado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
@@ -58,6 +58,22 @@
    "fecha": "2026-12-07T11:52:00+01:00",
    "por": "Xavi (chat 7-dic)",
    "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-07T18:27:02+00:00",
+   "por": "fábrica"
   }
- ]
+ ],
+ "voz": {
+  "audio": "fabrica/cola/2026-12/audio/cuanta-pasta-419.mp3",
+  "palabras": "fabrica/cola/2026-12/audio/cuanta-pasta-419.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 156
+ },
+ "salida": {
+  "mp4": "lote-2026-12-14/cuanta-pasta-419.mp4",
+  "sha256": "0a2672f7196dcfe271e7c034fe9689ab5a36b3ff2b5c66a8379bacee50aac0d8",
+  "bytes": 7132180
+ }
 }

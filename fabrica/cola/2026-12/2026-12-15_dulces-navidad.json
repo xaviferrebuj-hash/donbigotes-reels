@@ -3,7 +3,7 @@
  "fecha": "2026-12-15T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "aprobado",
+ "estado": "renderizado",
  "formato": "Misión Sonrisa",
  "serie": "Misión Sonrisa",
  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
@@ -58,7 +58,23 @@
    "fecha": "2026-12-07T11:52:00+01:00",
    "por": "Xavi (chat 7-dic)",
    "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-07T18:27:56+00:00",
+   "por": "fábrica"
   }
  ],
- "fuentes": "Dulces con las comidas, menos perjudiciales que entre horas: AEP, En Familia («Zumos, refrescos y chuches»); SEOP 2022 (alimentación: desaconseja los azúcares entre comidas). Cepillado nocturno: fuentes de la semana del 7-dic. Leídas el 7-dic-2026."
+ "fuentes": "Dulces con las comidas, menos perjudiciales que entre horas: AEP, En Familia («Zumos, refrescos y chuches»); SEOP 2022 (alimentación: desaconseja los azúcares entre comidas). Cepillado nocturno: fuentes de la semana del 7-dic. Leídas el 7-dic-2026.",
+ "voz": {
+  "audio": "fabrica/cola/2026-12/audio/dulces-navidad-419.mp3",
+  "palabras": "fabrica/cola/2026-12/audio/dulces-navidad-419.json",
+  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+  "creditos": 148
+ },
+ "salida": {
+  "mp4": "lote-2026-12-14/dulces-navidad-419.mp4",
+  "sha256": "068b75bccf08f0c314f0d65c922b4c5e2b0c9750050951ef3652ce90af448fe9",
+  "bytes": 8206621
+ }
 }
