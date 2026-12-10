@@ -3,7 +3,7 @@
  "fecha": "2026-12-09T20:00:00+01:00",
  "variante": "419",
  "plantilla": "ilustraciones",
- "estado": "programado",
+ "estado": "publicado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "S2: apertura «golpe» (zoom y gancho con rebote en el primer segundo)",
@@ -75,6 +75,12 @@
    "fecha": "2026-11-30T13:41:00+01:00",
    "por": "Claude (chat 30-nov)",
    "nota": "TikTok + Short + Reel, 20:00; vídeo por URL raw fijada a fe533a9"
+  },
+  {
+   "estado": "publicado",
+   "fecha": "2026-12-10T09:53:13+01:00",
+   "por": "Claude (tarea del jueves)",
+   "nota": "Metricool: PUBLISHED en TikTok, YouTube e Instagram, con URL pública"
   }
  ],
  "voz": {

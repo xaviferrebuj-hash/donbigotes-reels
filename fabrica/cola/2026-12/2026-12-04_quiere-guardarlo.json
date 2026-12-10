@@ -3,7 +3,7 @@
  "fecha": "2026-12-04T20:00:00+01:00",
  "variante": "es",
  "plantilla": "ilustraciones",
- "estado": "programado",
+ "estado": "publicado",
  "formato": "Bigotes responde",
  "serie": "Bigotes responde",
  "tecnica": "base + enlace en pantalla (semana de control)",
@@ -104,6 +104,12 @@
    "fecha": "2026-11-23T10:17:59+00:00",
    "por": "Claude (chat 23-nov)",
    "nota": "v3 en Metricool: vídeo y texto cambiados en TikTok, Short y Reel; mismas fechas, 20:00"
+  },
+  {
+   "estado": "publicado",
+   "fecha": "2026-12-10T09:53:13+01:00",
+   "por": "Claude (tarea del jueves)",
+   "nota": "Metricool: PUBLISHED en TikTok, YouTube e Instagram, con URL pública"
   }
  ],
  "planos_v1": [

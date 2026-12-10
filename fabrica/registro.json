@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T18:30:20+00:00",
+ "actualizado": "2026-12-10T09:53:13+01:00",
  "eventos": [
   {
    "fecha": "2026-10-22T21:30:39+00:00",
@@ -258,6 +258,11 @@
    "pieza": "nochebuena",
    "estado": "renderizado",
    "mp4": "lote-2026-12-14/nochebuena-es.mp4"
+  },
+  {
+   "fecha": "2026-12-10T09:53:13+01:00",
+   "tipo": "comprobacion_jueves",
+   "resumen": "Publicados (PUBLISHED en Metricool, TikTok+YouTube+IG): mi-historia-1 (3-dic), quiere-guardarlo (4-dic), se-mueve-no-cae (7-dic), primer-dentista (8-dic), le-dejo-mas (9-dic). 7 piezas programadas 10-18-dic, 18 publicaciones PENDING con ids correctos y ajustes bien (TikTok title=text, isAigc, commercialContentOwnBrand; YouTube short, IA, madeForKids false; IG Reel isAiGenerated). Sin errores. Martes 15-dic cubierto (dulces-navidad). Nada programado del 19 al 31-dic salvo prueba-voz (renderizado, prueba técnica)."
   }
  ]
 }
