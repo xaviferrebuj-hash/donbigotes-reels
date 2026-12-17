@@ -1,0 +1,68 @@
+{
+ "slug": "pasta",
+ "fecha": "2026-12-22T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Misión Sonrisa",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-1-17dic, ratoncito_app/tool/nube/canal/). Sin campo voz a propósito: procesar.py no lo vuelve a montar ni en --prueba. Los textos son los del guion; el texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Cuánta pasta de dientes le ponen al cepillo?",
+  "Muchas veces ponemos más de la cuenta.",
+  "Hasta los tres años, basta con un granito de arroz.",
+  "De los tres a los seis, del tamaño de un guisante.",
+  "Así tiene el flúor que necesita y traga mucho menos.",
+  "¿Cuánta le ponen ustedes: un arroz, un guisante o una tira entera? Cuéntenlo en los comentarios."
+ ],
+ "textos": {
+  "tiktok": "¿Cuánta pasta de dientes le ponen al cepillo? Hasta los 3 años, un granito de arroz; de 3 a 6, un guisante. ¿Cuánta ponen ustedes? Cuéntenlo en los comentarios. donbigotes.app #cepillado #dientesdeleche #ratonperez #donbigotes",
+  "instagram": "¿Cuánta pasta de dientes le ponen al cepillo? Hasta los 3 años, un granito de arroz; de 3 a 6, un guisante. ¿Cuánta ponen ustedes? Cuéntenlo en los comentarios. donbigotes.app #cepillado #dientesdeleche #ratonperez #donbigotes",
+  "youtube_titulo": "¿Cuánta pasta de dientes para niños? Arroz o guisante, según la edad",
+  "youtube_enlace": "https://donbigotes.app/es-419/cancion-cepillado-dientes/?utm_source=youtube&utm_medium=social&utm_campaign=pasta&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 17-dic 09:05 («ok aprobados se pueden programar»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T01:15:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "normas definitivas y primera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-17T02:20:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkXdqHU2tjJBSnvqai)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-17T09:05:00+01:00",
+   "por": "Xavi",
+   "nota": "«ok aprobados se pueden programar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T09:08:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d2a0638"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T21:20:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "pieza JSON creada a posteriori para que el vigilante y la tarea del jueves la vean"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-21/pasta-419.mp4",
+  "sha256": "8697b0e4e992a97e5ba388e227093c0901cb66de219141157df761b2d0b629cb",
+  "bytes": 3653640
+ },
+ "metricool": {
+  "tiktok": 472422057,
+  "instagram": 472422071,
+  "youtube": 472422080
+ }
+}

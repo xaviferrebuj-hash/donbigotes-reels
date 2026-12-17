@@ -1,0 +1,61 @@
+{
+ "slug": "orden-dientes",
+ "fecha": "2026-12-21T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-1-17dic, ratoncito_app/tool/nube/canal/). Sin campo voz a propósito: procesar.py no lo vuelve a montar ni en --prueba. Los textos son los del guion; el texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "guion": "ratoncito_app/tool/nube/canal/piezas/2026-12-tirada-1/orden-dientes.json (don-bigotes, rama nube/tirada-1-17dic)",
+ "textos": {
+  "tiktok": "¿Saben cuál es el último diente de leche en caerse? Las muelitas del fondo, hasta los 12 años. ¿A qué edad se le cayó el primero: 5, 6 o 7? donbigotes.app #dientesdeleche #ratonperez #donbigotes",
+  "instagram": "¿Saben cuál es el último diente de leche en caerse? Las muelitas del fondo, hasta los 12 años. ¿A qué edad se le cayó el primero: 5, 6 o 7? donbigotes.app #dientesdeleche #ratonperez #donbigotes",
+  "youtube_titulo": "¿En qué orden se caen los dientes de leche?",
+  "youtube_enlace": "https://donbigotes.app/es-419/cuando-se-caen-los-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=orden-dientes&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 17-dic 09:05 («ok aprobados se pueden programar»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T01:15:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "normas definitivas y primera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-17T02:20:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkXdqHU2tjJBSnvqai)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-17T09:05:00+01:00",
+   "por": "Xavi",
+   "nota": "«ok aprobados se pueden programar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T09:08:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d2a0638"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T21:20:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "pieza JSON creada a posteriori para que el vigilante y la tarea del jueves la vean"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-21/orden-dientes-419.mp4",
+  "sha256": "bc9793cf17dc746ca559660729b7757a9aaf0b23cb597d51277f21ed2da32725",
+  "bytes": 3591073
+ },
+ "metricool": {
+  "tiktok": 472422015,
+  "instagram": 472422026,
+  "youtube": 472422039
+ }
+}

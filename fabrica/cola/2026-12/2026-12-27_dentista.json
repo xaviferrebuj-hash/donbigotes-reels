@@ -1,0 +1,68 @@
+{
+ "slug": "dentista",
+ "fecha": "2026-12-27T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Misión Sonrisa",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-1-17dic, ratoncito_app/tool/nube/canal/). Sin campo voz a propósito: procesar.py no lo vuelve a montar ni en --prueba. Los textos son los del guion; el texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Cuándo hay que ir al dentista por primera vez?",
+  "Muchas familias esperan a los tres o cuatro años.",
+  "Lo recomendado es mucho antes: cuando sale el primer diente.",
+  "Y como muy tarde, antes de su primer cumpleaños.",
+  "Es una visita cortita, y así el dentista no le da miedo.",
+  "¿Cuándo fue la primera vez en su casa: antes de 1, de 1 a 3 o después de 3? Cuéntenlo en los comentarios."
+ ],
+ "textos": {
+  "tiktok": "¿Cuándo hay que ir al dentista por primera vez? Cuando sale el primer diente y, como muy tarde, antes del primer cumpleaños. ¿Cuándo fue en su casa? donbigotes.app #dentista #dientesdeleche #ratonperez #donbigotes",
+  "instagram": "¿Cuándo hay que ir al dentista por primera vez? Cuando sale el primer diente y, como muy tarde, antes del primer cumpleaños. ¿Cuándo fue en su casa? donbigotes.app #dentista #dientesdeleche #ratonperez #donbigotes",
+  "youtube_titulo": "Primera visita al dentista: ¿a qué edad?",
+  "youtube_enlace": "https://donbigotes.app/es-419/diario-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=dentista&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 17-dic 09:05 («ok aprobados se pueden programar»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T01:15:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "normas definitivas y primera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-17T02:20:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkXdqHU2tjJBSnvqai)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-17T09:05:00+01:00",
+   "por": "Xavi",
+   "nota": "«ok aprobados se pueden programar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T09:08:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d2a0638; movido del 24/25 al 26/27 a petición de Xavi (09:11)"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T21:20:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "pieza JSON creada a posteriori para que el vigilante y la tarea del jueves la vean"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-21/dentista-419.mp4",
+  "sha256": "ed5af8a0e1857b949acd71b5d33735fc35c51d11f8d9d6bc5f45cf0d200833b9",
+  "bytes": 3912051
+ },
+ "metricool": {
+  "tiktok": 472425994,
+  "instagram": 472426008,
+  "youtube": 472426013
+ }
+}

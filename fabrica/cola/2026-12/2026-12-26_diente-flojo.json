@@ -1,0 +1,68 @@
+{
+ "slug": "diente-flojo",
+ "fecha": "2026-12-26T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-1-17dic, ratoncito_app/tool/nube/canal/). Sin campo voz a propósito: procesar.py no lo vuelve a montar ni en --prueba. Los textos son los del guion; el texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Hay que arrancar un diente que se mueve?",
+  "Mi consejo es que no.",
+  "Que lo mueva con la lengua, despacito y sin forzar.",
+  "Cuando está listo, se cae solo.",
+  "Si duele mucho o tarda meses, consulten a su dentista.",
+  "¿Y en su casa? ¿Se cayó solo, con una manzana o con ayuda? Cuéntenlo en los comentarios."
+ ],
+ "textos": {
+  "tiktok": "¿Hay que arrancar un diente que se mueve? El Ratón Pérez dice que no: que lo mueva con la lengua, sin forzar, y se cae solo. ¿Cómo se cayó en su casa? donbigotes.app #dienteflojo #dientesdeleche #ratonperez #donbigotes",
+  "instagram": "¿Hay que arrancar un diente que se mueve? El Ratón Pérez dice que no: que lo mueva con la lengua, sin forzar, y se cae solo. ¿Cómo se cayó en su casa? donbigotes.app #dienteflojo #dientesdeleche #ratonperez #donbigotes",
+  "youtube_titulo": "¿Hay que arrancar un diente de leche flojo?",
+  "youtube_enlace": "https://donbigotes.app/es-419/primer-diente/?utm_source=youtube&utm_medium=social&utm_campaign=diente-flojo&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 17-dic 09:05 («ok aprobados se pueden programar»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T01:15:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "normas definitivas y primera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-17T02:20:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkXdqHU2tjJBSnvqai)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-17T09:05:00+01:00",
+   "por": "Xavi",
+   "nota": "«ok aprobados se pueden programar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T09:08:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d2a0638; movido del 24/25 al 26/27 a petición de Xavi (09:11)"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T21:20:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "pieza JSON creada a posteriori para que el vigilante y la tarea del jueves la vean"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-21/diente-flojo-419.mp4",
+  "sha256": "bde6a2da0c8e2e132c940692fa80b623996422bf31cbca9bfa0e233cade1ab7e",
+  "bytes": 3022256
+ },
+ "metricool": {
+  "tiktok": 472425944,
+  "instagram": 472425960,
+  "youtube": 472425975
+ }
+}

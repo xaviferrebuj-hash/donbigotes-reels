@@ -1,0 +1,68 @@
+{
+ "slug": "tiburon",
+ "fecha": "2026-12-23T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-1-17dic, ratoncito_app/tool/nube/canal/). Sin campo voz a propósito: procesar.py no lo vuelve a montar ni en --prueba. Los textos son los del guion; el texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Le está saliendo un diente detrás del de leche?",
+  "Los dentistas lo llaman dientes de tiburón, y es muy común.",
+  "Pasa sobre todo abajo, en los de enfrente.",
+  "Muchas veces el de leche se afloja y se cae solito.",
+  "Si pasan unas semanas y no se mueve, que lo vea su dentista.",
+  "¿Les pasó en casa, sí o no? Cuéntenlo en los comentarios."
+ ],
+ "textos": {
+  "tiktok": "¿Le sale un diente detrás del de leche? Se llama dientes de tiburón y es muy común. Si en unas semanas el de leche no se mueve, que lo vea su dentista. ¿Les pasó en casa? donbigotes.app #dientesdetiburon #dientesdeleche #ratonperez #donbigotes",
+  "instagram": "¿Le sale un diente detrás del de leche? Se llama dientes de tiburón y es muy común. Si en unas semanas el de leche no se mueve, que lo vea su dentista. ¿Les pasó en casa? donbigotes.app #dientesdetiburon #dientesdeleche #ratonperez #donbigotes",
+  "youtube_titulo": "Dientes de tiburón en niños: ¿es normal que salga un diente detrás?",
+  "youtube_enlace": "https://donbigotes.app/es-419/cuando-se-caen-los-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=tiburon&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 17-dic 09:05 («ok aprobados se pueden programar»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T01:15:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "normas definitivas y primera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-17T02:20:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkXdqHU2tjJBSnvqai)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-17T09:05:00+01:00",
+   "por": "Xavi",
+   "nota": "«ok aprobados se pueden programar»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T09:08:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d2a0638"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-17T21:20:00+01:00",
+   "por": "Claude (chat 17-dic)",
+   "nota": "pieza JSON creada a posteriori para que el vigilante y la tarea del jueves la vean"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-21/tiburon-419.mp4",
+  "sha256": "b4e4c0feee23b3902c63f5ce37e412528b9843954cf92ef35d2f01033d3b17aa",
+  "bytes": 3223143
+ },
+ "metricool": {
+  "tiktok": 472422100,
+  "instagram": 472422116,
+  "youtube": 472422132
+ }
+}
