@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T09:53:13+01:00",
+ "actualizado": "2026-12-17T09:53:32+01:00",
  "eventos": [
   {
    "fecha": "2026-10-22T21:30:39+00:00",
@@ -263,6 +263,11 @@
    "fecha": "2026-12-10T09:53:13+01:00",
    "tipo": "comprobacion_jueves",
    "resumen": "Publicados (PUBLISHED en Metricool, TikTok+YouTube+IG): mi-historia-1 (3-dic), quiere-guardarlo (4-dic), se-mueve-no-cae (7-dic), primer-dentista (8-dic), le-dejo-mas (9-dic). 7 piezas programadas 10-18-dic, 18 publicaciones PENDING con ids correctos y ajustes bien (TikTok title=text, isAigc, commercialContentOwnBrand; YouTube short, IA, madeForKids false; IG Reel isAiGenerated). Sin errores. Martes 15-dic cubierto (dulces-navidad). Nada programado del 19 al 31-dic salvo prueba-voz (renderizado, prueba técnica)."
+  },
+  {
+   "fecha": "2026-12-17T09:53:32+01:00",
+   "tipo": "comprobacion_jueves",
+   "resumen": "Publicados (PUBLISHED en Metricool): mi-historia-2 (10-dic), hasta-cuando-ayudo (11-dic), cuanta-pasta (14-dic), dulces-navidad (15-dic), de-viaje (16-dic). Sin errores. Pendientes: mi-historia-3 (17-dic) y nochebuena (18-dic), 5 publicaciones con ajustes bien. Lote 21-dic «Bigotes responde» (orden-dientes 21, pasta 22, tiburon 23, diente-flojo 26, dentista 27): 15 PENDING en Metricool, TikTok e IG bien; YouTube con isAiGeneratedContent false por norma §7 (NORMAS-CANAL-17DIC). Ese lote no tiene piezas en fabrica/cola. Martes 22-dic cubierto (pasta)."
   }
  ]
 }

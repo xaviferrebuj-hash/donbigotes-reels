@@ -1,95 +1,101 @@
 {
- "slug": "de-viaje",
- "fecha": "2026-12-16T20:00:00+01:00",
- "variante": "419",
- "plantilla": "ilustraciones",
- "estado": "programado",
- "formato": "Bigotes responde",
- "serie": "Bigotes responde",
- "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
- "apertura": "golpe",
- "frases": [
-  "Muchos papás me preguntan qué pasa si el diente se cae lejos de casa.",
-  "No pasa nada: mi prima Clementina lleva los mapas y sabe dónde duerme cada niño.",
-  "En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada.",
-  "Yo lo encuentro ahí, como siempre.",
-  "¿De qué quieren que les hable? Cuéntenmelo en los comentarios."
- ],
- "gancho": "¿Y si se le cae de viaje?",
- "enlace": "donbigotes.app",
- "planos": [
-  {
-   "archivo": "banco-estacion-carta.webp",
-   "cx": 0.47,
-   "deriva": 0.03
+  "slug": "de-viaje",
+  "fecha": "2026-12-16T20:00:00+01:00",
+  "variante": "419",
+  "plantilla": "ilustraciones",
+  "estado": "publicado",
+  "formato": "Bigotes responde",
+  "serie": "Bigotes responde",
+  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
+  "apertura": "golpe",
+  "frases": [
+    "Muchos papás me preguntan qué pasa si el diente se cae lejos de casa.",
+    "No pasa nada: mi prima Clementina lleva los mapas y sabe dónde duerme cada niño.",
+    "En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada.",
+    "Yo lo encuentro ahí, como siempre.",
+    "¿De qué quieren que les hable? Cuéntenmelo en los comentarios."
+  ],
+  "gancho": "¿Y si se le cae de viaje?",
+  "enlace": "donbigotes.app",
+  "planos": [
+    {
+      "archivo": "banco-estacion-carta.webp",
+      "cx": 0.47,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "cap04-6.webp",
+      "cx": 0.42,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "banco-viaje-almohada.webp",
+      "cx": 0.6,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "banco-barca-moneda.webp",
+      "cx": 0.45,
+      "deriva": 0.03
+    }
+  ],
+  "textos": {
+    "tiktok": "¿Y si el diente se cae de viaje? No pasa nada: la prima Clementina lleva los mapas y sabe dónde duerme cada niño. En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #vacaciones #dientedeleche #donbigotes",
+    "instagram": "¿Y si el diente se cae de viaje? No pasa nada: la prima Clementina lleva los mapas y sabe dónde duerme cada niño. En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #vacaciones #dientedeleche #donbigotes",
+    "youtube_titulo": "Se le cayó un diente de viaje: ¿llega el Ratón Pérez?",
+    "youtube_descripcion": "¿Y si el diente se cae de viaje? No pasa nada: la prima Clementina lleva los mapas y sabe dónde duerme cada niño. En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nLa carta del Ratón Pérez con su nombre, para imprimir: https://donbigotes.app/es-419/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=de-viaje&utm_content=419\n\n#ratonperez #vacaciones #dientedeleche #donbigotes",
+    "youtube_para_ninos": false
   },
-  {
-   "archivo": "cap04-6.webp",
-   "cx": 0.42,
-   "deriva": 0.03
+  "revision_xavi": "aprobado 7-dic 20:13 («ok se pueden publicar»)",
+  "historial": [
+    {
+      "estado": "preparado",
+      "fecha": "2026-12-07T11:55:00+01:00",
+      "por": "Claude (reunión 5, chat del 7-dic)"
+    },
+    {
+      "estado": "aprobado",
+      "fecha": "2026-12-07T11:52:00+01:00",
+      "por": "Xavi (chat 7-dic)",
+      "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+    },
+    {
+      "estado": "renderizado",
+      "fecha": "2026-12-07T18:28:49+00:00",
+      "por": "fábrica"
+    },
+    {
+      "estado": "revisado",
+      "fecha": "2026-12-07T20:13:00+01:00",
+      "por": "Xavi",
+      "nota": "vio los vídeos en el chat: «ok se pueden publicar»"
+    },
+    {
+      "estado": "programado",
+      "fecha": "2026-12-07T20:15:00+01:00",
+      "por": "Claude (chat 7-dic)",
+      "nota": "TikTok + Short (Instagram a 2 por semana, decisión de Claude del 7-dic), 20:00; vídeo por URL raw fijada a 47d305d"
+    },
+    {
+      "estado": "publicado",
+      "fecha": "2026-12-17T09:53:32+01:00",
+      "por": "Claude (tarea del jueves)",
+      "nota": "PUBLISHED en Metricool en todas sus redes; sin errores"
+    }
+  ],
+  "voz": {
+    "audio": "fabrica/cola/2026-12/audio/de-viaje-419.mp3",
+    "palabras": "fabrica/cola/2026-12/audio/de-viaje-419.json",
+    "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+    "creditos": 132
   },
-  {
-   "archivo": "banco-viaje-almohada.webp",
-   "cx": 0.6,
-   "deriva": 0.03
+  "salida": {
+    "mp4": "lote-2026-12-14/de-viaje-419.mp4",
+    "sha256": "bdba0350d5e977949c47f2173f8a713e9bf152fe9dbd8cc1fbf6a91583c6ed44",
+    "bytes": 6843099
   },
-  {
-   "archivo": "banco-barca-moneda.webp",
-   "cx": 0.45,
-   "deriva": 0.03
+  "metricool": {
+    "tiktok": 458282062,
+    "youtube": 458282107
   }
- ],
- "textos": {
-  "tiktok": "¿Y si el diente se cae de viaje? No pasa nada: la prima Clementina lleva los mapas y sabe dónde duerme cada niño. En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #vacaciones #dientedeleche #donbigotes",
-  "instagram": "¿Y si el diente se cae de viaje? No pasa nada: la prima Clementina lleva los mapas y sabe dónde duerme cada niño. En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios. donbigotes.app\n\n#ratonperez #vacaciones #dientedeleche #donbigotes",
-  "youtube_titulo": "Se le cayó un diente de viaje: ¿llega el Ratón Pérez?",
-  "youtube_descripcion": "¿Y si el diente se cae de viaje? No pasa nada: la prima Clementina lleva los mapas y sabe dónde duerme cada niño. En casa de los abuelos, en un hotel o en la playa, el diente va bajo la almohada. ¿De qué quieren que hablemos? Cuéntenlo en los comentarios.\n\nLa carta del Ratón Pérez con su nombre, para imprimir: https://donbigotes.app/es-419/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=de-viaje&utm_content=419\n\n#ratonperez #vacaciones #dientedeleche #donbigotes",
-  "youtube_para_ninos": false
- },
- "revision_xavi": "aprobado 7-dic 20:13 («ok se pueden publicar»)",
- "historial": [
-  {
-   "estado": "preparado",
-   "fecha": "2026-12-07T11:55:00+01:00",
-   "por": "Claude (reunión 5, chat del 7-dic)"
-  },
-  {
-   "estado": "aprobado",
-   "fecha": "2026-12-07T11:52:00+01:00",
-   "por": "Xavi (chat 7-dic)",
-   "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
-  },
-  {
-   "estado": "renderizado",
-   "fecha": "2026-12-07T18:28:49+00:00",
-   "por": "fábrica"
-  },
-  {
-   "estado": "revisado",
-   "fecha": "2026-12-07T20:13:00+01:00",
-   "por": "Xavi",
-   "nota": "vio los vídeos en el chat: «ok se pueden publicar»"
-  },
-  {
-   "estado": "programado",
-   "fecha": "2026-12-07T20:15:00+01:00",
-   "por": "Claude (chat 7-dic)",
-   "nota": "TikTok + Short (Instagram a 2 por semana, decisión de Claude del 7-dic), 20:00; vídeo por URL raw fijada a 47d305d"
-  }
- ],
- "voz": {
-  "audio": "fabrica/cola/2026-12/audio/de-viaje-419.mp3",
-  "palabras": "fabrica/cola/2026-12/audio/de-viaje-419.json",
-  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
-  "creditos": 132
- },
- "salida": {
-  "mp4": "lote-2026-12-14/de-viaje-419.mp4",
-  "sha256": "bdba0350d5e977949c47f2173f8a713e9bf152fe9dbd8cc1fbf6a91583c6ed44",
-  "bytes": 6843099
- },
- "metricool": {
-  "tiktok": 458282062,
-  "youtube": 458282107
- }
 }
