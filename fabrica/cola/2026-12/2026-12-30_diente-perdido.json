@@ -1,0 +1,60 @@
+{
+ "slug": "diente-perdido",
+ "fecha": "2026-12-30T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "La noche del ratón",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-2-17dic). Sin campo voz a propósito: procesar.py no lo vuelve a montar. El texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Y si el diente se pierde antes de que yo llegue?",
+  "Por el desagüe, en el recreo o en la comida: pasa más de lo que creen.",
+  "No pasa nada. Pueden dejarme una notita contando qué ocurrió.",
+  "Si la firman ustedes, para mí vale igual que el diente.",
+  "Esa noche paso por su casa como siempre.",
+  "¿Alguna vez se les perdió uno: sí o no? Cuéntenlo en los comentarios."
+ ],
+ "textos": {
+  "youtube_titulo": "¿Se perdió el diente? Qué hacer para que pase el Ratón Pérez",
+  "youtube_enlace": "https://donbigotes.app/es-419/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=diente-perdido&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 18-dic 23:48 («aprobados»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T21:03:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "temas de la segunda tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-18T00:00:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrnYawPypgFSKPw95n4)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-18T23:48:00+01:00",
+   "por": "Xavi",
+   "nota": "«aprobados»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-18T23:50:00+01:00",
+   "por": "Claude (chat 18-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de 9c65578"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-28/diente-perdido-419.mp4",
+  "sha256": "161e4d8c112257555a5e07adc61a21c5fe2353015f812e1700f9f0afa32b1485",
+  "bytes": 3680854
+ },
+ "metricool": {
+  "tiktok": 475245049,
+  "instagram": 475245058,
+  "youtube": 475245071
+ }
+}

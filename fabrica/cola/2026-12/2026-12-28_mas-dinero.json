@@ -1,0 +1,60 @@
+{
+ "slug": "mas-dinero",
+ "fecha": "2026-12-28T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "La noche del ratón",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-2-17dic). Sin campo voz a propósito: procesar.py no lo vuelve a montar. El texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Qué le dicen si un compañero recibió el doble por su diente?",
+  "Pasa en muchas escuelas, y es normal que pregunte.",
+  "Yo tengo un acuerdo distinto con cada familia.",
+  "Cada casa decide lo que dejo, según sus costumbres.",
+  "Pero todos los dientes me hacen la misma ilusión.",
+  "¿Y en su casa? ¿Dejo monedas, un billete o un regalo? Cuéntenlo en los comentarios."
+ ],
+ "textos": {
+  "youtube_titulo": "¿Por qué el Ratón Pérez le dejó el doble a otro niño?",
+  "youtube_enlace": "https://donbigotes.app/es-419/carta-raton-perez-segun-edad/?utm_source=youtube&utm_medium=social&utm_campaign=mas-dinero&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 18-dic 23:48 («aprobados»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T21:03:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "temas de la segunda tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-18T00:00:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrnYawPypgFSKPw95n4)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-18T23:48:00+01:00",
+   "por": "Xavi",
+   "nota": "«aprobados»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-18T23:50:00+01:00",
+   "por": "Claude (chat 18-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de 9c65578"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-28/mas-dinero-419.mp4",
+  "sha256": "fab6fb764d49e4ad823e0f3bb539d1801f1a190639ca3a9187c0c2db07702d2e",
+  "bytes": 3730922
+ },
+ "metricool": {
+  "tiktok": 475244955,
+  "instagram": 475244979,
+  "youtube": 475244988
+ }
+}

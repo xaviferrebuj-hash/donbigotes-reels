@@ -1,0 +1,60 @@
+{
+ "slug": "muela-seis",
+ "fecha": "2026-12-29T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-2-17dic). Sin campo voz a propósito: procesar.py no lo vuelve a montar. El texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Sabían que puede salir una muela definitiva sin que se caiga ninguna?",
+  "Es la muela de los seis años.",
+  "Sale al fondo, detrás de la última muela de leche.",
+  "Por eso muchas familias no la notan, o creen que es de leche.",
+  "Es para toda la vida: cepíllenla bien al fondo.",
+  "¿Ya la descubrieron en casa: sí, no o voy a mirar? Cuéntenlo en los comentarios."
+ ],
+ "textos": {
+  "youtube_titulo": "La muela de los seis años: sale sin que se caiga ningún diente",
+  "youtube_enlace": "https://donbigotes.app/es-419/cuando-se-caen-los-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=muela-seis&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 18-dic 23:48 («aprobados»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-17T21:03:00+01:00",
+   "por": "Xavi (chat 17-dic)",
+   "nota": "temas de la segunda tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-18T00:00:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrnYawPypgFSKPw95n4)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-18T23:48:00+01:00",
+   "por": "Xavi",
+   "nota": "«aprobados»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-18T23:50:00+01:00",
+   "por": "Claude (chat 18-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de 9c65578"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2026-12-28/muela-seis-419.mp4",
+  "sha256": "a229f19f6ebc107f660603b54745d110ee68acacaaef4e3b4b17ba7797842859",
+  "bytes": 3674953
+ },
+ "metricool": {
+  "tiktok": 475245005,
+  "instagram": 475245020,
+  "youtube": 475245032
+ }
+}
