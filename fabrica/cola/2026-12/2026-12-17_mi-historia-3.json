@@ -1,96 +1,102 @@
 {
- "slug": "mi-historia-3",
- "fecha": "2026-12-17T20:00:00+01:00",
- "variante": "419",
- "plantilla": "ilustraciones",
- "estado": "programado",
- "formato": "Mi historia",
- "serie": "Mi historia",
- "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
- "apertura": "golpe",
- "frases": [
-  "Esta es la noche en la que más vergüenza he pasado en toda mi vida de Ratón.",
-  "Había subido tres pisos de escalera por error, y debajo de aquella cama hacía calorcito.",
-  "Pensé: solo un momento. Y me desperté con luz de mañana.",
-  "Salí, claro. Pero esa es otra historia.",
-  "Síganme para la parte 4."
- ],
- "gancho": "Mi historia · Parte 3:\nLa noche que me dormí",
- "enlace": "donbigotes.app",
- "planos": [
-  {
-   "archivo": "cap04-5.webp",
-   "cx": 0.5,
-   "deriva": 0.03
+  "slug": "mi-historia-3",
+  "fecha": "2026-12-17T20:00:00+01:00",
+  "variante": "419",
+  "plantilla": "ilustraciones",
+  "estado": "publicado",
+  "formato": "Mi historia",
+  "serie": "Mi historia",
+  "tecnica": "S2: apertura «golpe» (se repite; la S3, cifra en grande, no está programada en montar.py)",
+  "apertura": "golpe",
+  "frases": [
+    "Esta es la noche en la que más vergüenza he pasado en toda mi vida de Ratón.",
+    "Había subido tres pisos de escalera por error, y debajo de aquella cama hacía calorcito.",
+    "Pensé: solo un momento. Y me desperté con luz de mañana.",
+    "Salí, claro. Pero esa es otra historia.",
+    "Síganme para la parte 4."
+  ],
+  "gancho": "Mi historia · Parte 3:\nLa noche que me dormí",
+  "enlace": "donbigotes.app",
+  "planos": [
+    {
+      "archivo": "cap04-5.webp",
+      "cx": 0.5,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "cap04-1.webp",
+      "cx": 0.4,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "banco-dormido-bajo-cama.webp",
+      "cx": 0.55,
+      "deriva": 0.03
+    },
+    {
+      "archivo": "cap04-4.webp",
+      "cx": 0.58,
+      "deriva": 0.03
+    }
+  ],
+  "textos": {
+    "tiktok": "Mi historia · Parte 3. La noche que el Ratón Pérez se quedó dormido debajo de una cama: tres pisos de escalera por error, un rincón calentito, y al abrir los ojos ya era de día. Síguenos para la parte 4. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+    "instagram": "Mi historia · Parte 3. La noche que el Ratón Pérez se quedó dormido debajo de una cama: tres pisos de escalera por error, un rincón calentito, y al abrir los ojos ya era de día. Síguenos para la parte 4. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+    "youtube_titulo": "La noche que el Ratón Pérez se quedó dormido · Mi historia, parte 3",
+    "youtube_descripcion": "Mi historia · Parte 3. La noche que el Ratón Pérez se quedó dormido debajo de una cama: tres pisos de escalera por error, un rincón calentito, y al abrir los ojos ya era de día. Síguenos para la parte 4.\n\nLa historia de Don Bigotes, el cuento del Ratón Pérez en 10 capítulos: https://donbigotes.app/es-419/cuento-raton-perez/?utm_source=youtube&utm_medium=social&utm_campaign=mi-historia-3&utm_content=419\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
+    "youtube_para_ninos": false
   },
-  {
-   "archivo": "cap04-1.webp",
-   "cx": 0.4,
-   "deriva": 0.03
+  "revision_xavi": "aprobado 7-dic 20:13 («ok se pueden publicar»)",
+  "historial": [
+    {
+      "estado": "preparado",
+      "fecha": "2026-12-07T11:55:00+01:00",
+      "por": "Claude (reunión 5, chat del 7-dic)"
+    },
+    {
+      "estado": "aprobado",
+      "fecha": "2026-12-07T11:52:00+01:00",
+      "por": "Xavi (chat 7-dic)",
+      "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
+    },
+    {
+      "estado": "renderizado",
+      "fecha": "2026-12-07T18:29:36+00:00",
+      "por": "fábrica"
+    },
+    {
+      "estado": "revisado",
+      "fecha": "2026-12-07T20:13:00+01:00",
+      "por": "Xavi",
+      "nota": "vio los vídeos en el chat: «ok se pueden publicar»"
+    },
+    {
+      "estado": "programado",
+      "fecha": "2026-12-07T20:15:00+01:00",
+      "por": "Claude (chat 7-dic)",
+      "nota": "TikTok + Short + Reel, 20:00; vídeo por URL raw fijada a 47d305d"
+    },
+    {
+      "estado": "publicado",
+      "fecha": "2026-12-24T09:53:44+01:00",
+      "por": "Claude (tarea del jueves)",
+      "nota": "PUBLISHED en Metricool en todas sus redes; sin errores"
+    }
+  ],
+  "voz": {
+    "audio": "fabrica/cola/2026-12/audio/mi-historia-3-419.mp3",
+    "palabras": "fabrica/cola/2026-12/audio/mi-historia-3-419.json",
+    "origen": "ElevenLabs eleven_v3 (with-timestamps)",
+    "creditos": 115
   },
-  {
-   "archivo": "banco-dormido-bajo-cama.webp",
-   "cx": 0.55,
-   "deriva": 0.03
+  "salida": {
+    "mp4": "lote-2026-12-14/mi-historia-3-419.mp4",
+    "sha256": "d6f3758926263dc1d0dc281608fef1202a01c03a718c09f1b918ae5633ca90d1",
+    "bytes": 4664475
   },
-  {
-   "archivo": "cap04-4.webp",
-   "cx": 0.58,
-   "deriva": 0.03
+  "metricool": {
+    "tiktok": 458282150,
+    "youtube": 458282171,
+    "instagram": 458282192
   }
- ],
- "textos": {
-  "tiktok": "Mi historia · Parte 3. La noche que el Ratón Pérez se quedó dormido debajo de una cama: tres pisos de escalera por error, un rincón calentito, y al abrir los ojos ya era de día. Síguenos para la parte 4. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
-  "instagram": "Mi historia · Parte 3. La noche que el Ratón Pérez se quedó dormido debajo de una cama: tres pisos de escalera por error, un rincón calentito, y al abrir los ojos ya era de día. Síguenos para la parte 4. donbigotes.app\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
-  "youtube_titulo": "La noche que el Ratón Pérez se quedó dormido · Mi historia, parte 3",
-  "youtube_descripcion": "Mi historia · Parte 3. La noche que el Ratón Pérez se quedó dormido debajo de una cama: tres pisos de escalera por error, un rincón calentito, y al abrir los ojos ya era de día. Síguenos para la parte 4.\n\nLa historia de Don Bigotes, el cuento del Ratón Pérez en 10 capítulos: https://donbigotes.app/es-419/cuento-raton-perez/?utm_source=youtube&utm_medium=social&utm_campaign=mi-historia-3&utm_content=419\n\n#ratonperez #cuentoinfantil #cuentosparadormir #donbigotes",
-  "youtube_para_ninos": false
- },
- "revision_xavi": "aprobado 7-dic 20:13 («ok se pueden publicar»)",
- "historial": [
-  {
-   "estado": "preparado",
-   "fecha": "2026-12-07T11:55:00+01:00",
-   "por": "Claude (reunión 5, chat del 7-dic)"
-  },
-  {
-   "estado": "aprobado",
-   "fecha": "2026-12-07T11:52:00+01:00",
-   "por": "Xavi (chat 7-dic)",
-   "nota": "OK a los cinco temas con un cambio: dulces en vez de turrones (se vende más en LATAM). Ve cada vídeo en el chat antes de programar"
-  },
-  {
-   "estado": "renderizado",
-   "fecha": "2026-12-07T18:29:36+00:00",
-   "por": "fábrica"
-  },
-  {
-   "estado": "revisado",
-   "fecha": "2026-12-07T20:13:00+01:00",
-   "por": "Xavi",
-   "nota": "vio los vídeos en el chat: «ok se pueden publicar»"
-  },
-  {
-   "estado": "programado",
-   "fecha": "2026-12-07T20:15:00+01:00",
-   "por": "Claude (chat 7-dic)",
-   "nota": "TikTok + Short + Reel, 20:00; vídeo por URL raw fijada a 47d305d"
-  }
- ],
- "voz": {
-  "audio": "fabrica/cola/2026-12/audio/mi-historia-3-419.mp3",
-  "palabras": "fabrica/cola/2026-12/audio/mi-historia-3-419.json",
-  "origen": "ElevenLabs eleven_v3 (with-timestamps)",
-  "creditos": 115
- },
- "salida": {
-  "mp4": "lote-2026-12-14/mi-historia-3-419.mp4",
-  "sha256": "d6f3758926263dc1d0dc281608fef1202a01c03a718c09f1b918ae5633ca90d1",
-  "bytes": 4664475
- },
- "metricool": {
-  "tiktok": 458282150,
-  "youtube": 458282171,
-  "instagram": 458282192
- }
 }
