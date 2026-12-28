@@ -1,0 +1,63 @@
+{
+ "slug": "dientes-chuecos",
+ "fecha": "2027-01-07T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Bigotes responde",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-3-28dic). Sin campo voz a propósito: procesar.py no lo vuelve a montar. El texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Los dientes nuevos le salieron chuecos o separados?",
+  "Asusta mucho, y casi siempre es normal.",
+  "Los de enfrente suelen salir un poco abiertos, como abanico.",
+  "Cuando salen los de al lado, se van acomodando solos.",
+  "Si les preocupa, su dentista lo revisa en una visita.",
+  "¿Les pasó en casa: sí o no? Cuéntenlo en los comentarios."
+ ],
+ "fuentes": [
+  "MyHealth Alberta (Alberta Health Services), «Tooth Development in Children»: los dientes de enfrente definitivos pueden salir inclinados y verse torcidos; es normal y se enderezan al salir los demás (encargo del 28-dic-2026)."
+ ],
+ "textos": {
+  "youtube_titulo": "¿Dientes nuevos chuecos o separados? Casi siempre es normal",
+  "youtube_enlace": "https://donbigotes.app/es-419/cuando-se-caen-los-dientes-de-leche/?utm_source=youtube&utm_medium=social&utm_campaign=dientes-chuecos&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 28-dic 20:26 («vídeos, vale, sí, aprobados, no hay problema»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-28T19:14:00+01:00",
+   "por": "Xavi (chat 28-dic)",
+   "nota": "temas de la tercera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-28T19:58:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkxMPGvHvegW4y51TK)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-28T20:26:00+01:00",
+   "por": "Xavi",
+   "nota": "«aprobados»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-28T20:31:00+01:00",
+   "por": "Claude (chat 28-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d078091"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2027-01-04/dientes-chuecos-419.mp4",
+  "sha256": "232331deff6820adbe14b88f781e1f40a61ee063d9937f6856de0acc1ffa8df1",
+  "bytes": 3318436
+ },
+ "metricool": {
+  "tiktok": 490672292,
+  "instagram": 490672314,
+  "youtube": 490672338
+ }
+}

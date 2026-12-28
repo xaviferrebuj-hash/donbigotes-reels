@@ -1,0 +1,64 @@
+{
+ "slug": "enjuague",
+ "fecha": "2027-01-08T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "Misión Sonrisa",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-3-28dic). Sin campo voz a propósito: procesar.py no lo vuelve a montar. El texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "Después de cepillarse, ¿hay que enjuagarse con agua?",
+  "Casi todos lo hacemos, y lo recomendado es que no.",
+  "Basta con escupir la espuma que sobra.",
+  "Así el flúor de la pasta se queda en los dientes y los protege.",
+  "Y de pasta, solo un arroz o un guisante, según la edad.",
+  "¿En su casa se enjuagan: sí o no? Cuéntenlo en los comentarios."
+ ],
+ "fuentes": [
+  "Sociedad Española de Odontopediatría (SEOP), recomendaciones de 2019 sobre pasta con flúor: escupir los restos de pasta y no enjuagar con agua; cantidad de un grano de arroz o de un guisante según la edad.",
+  "American Academy of Pediatrics, HealthyChildren.org: no hace falta enjuagarse con agua después del cepillado (encargo del 28-dic-2026)."
+ ],
+ "textos": {
+  "youtube_titulo": "¿Enjuagarse con agua después de cepillarse? Lo recomendado es que no",
+  "youtube_enlace": "https://donbigotes.app/es-419/cancion-cepillado-dientes/?utm_source=youtube&utm_medium=social&utm_campaign=enjuague&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 28-dic 20:26 («vídeos, vale, sí, aprobados, no hay problema»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-28T19:14:00+01:00",
+   "por": "Xavi (chat 28-dic)",
+   "nota": "temas de la tercera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-28T19:58:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkxMPGvHvegW4y51TK)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-28T20:26:00+01:00",
+   "por": "Xavi",
+   "nota": "«aprobados»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-28T20:31:00+01:00",
+   "por": "Claude (chat 28-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d078091"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2027-01-04/enjuague-419.mp4",
+  "sha256": "a86eefc67f9368eb3087b60c6abf1f136380e2be3c72559a56af73d555a0760b",
+  "bytes": 3458615
+ },
+ "metricool": {
+  "tiktok": 490672403,
+  "instagram": 490672420,
+  "youtube": 490672435
+ }
+}

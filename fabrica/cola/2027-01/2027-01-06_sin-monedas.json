@@ -1,0 +1,63 @@
+{
+ "slug": "sin-monedas",
+ "fecha": "2027-01-06T20:00:00+01:00",
+ "variante": "419",
+ "plantilla": "canal",
+ "estado": "programado",
+ "formato": "Bigotes responde",
+ "serie": "La noche del ratón",
+ "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-3-28dic). Sin campo voz a propósito: procesar.py no lo vuelve a montar. El texto exacto publicado es el de Metricool.",
+ "enlace": "donbigotes.app",
+ "frases": [
+  "¿Se cayó el diente y esta noche no hay monedas en casa?",
+  "No se apuren: a mí también me pasa.",
+  "Hay noches en que dejo una notita que dice «vuelvo mañana».",
+  "Otras veces dejo una carta o un dibujo en lugar de la moneda.",
+  "Lo importante es que amanezca algo bajo la almohada.",
+  "¿Les ha pasado en casa: sí o no? Cuéntenlo en los comentarios."
+ ],
+ "fuentes": [
+  "Sin dato de salud (encargo del 28-dic-2026)."
+ ],
+ "textos": {
+  "youtube_titulo": "¿No hay monedas esta noche? Qué puede dejar el Ratón Pérez",
+  "youtube_enlace": "https://donbigotes.app/es-419/carta-para-imprimir/?utm_source=youtube&utm_medium=social&utm_campaign=sin-monedas&utm_content=419",
+  "youtube_para_ninos": false
+ },
+ "revision_xavi": "aprobado 28-dic 20:26 («vídeos, vale, sí, aprobados, no hay problema»)",
+ "historial": [
+  {
+   "estado": "aprobado",
+   "fecha": "2026-12-28T19:14:00+01:00",
+   "por": "Xavi (chat 28-dic)",
+   "nota": "temas de la tercera tirada"
+  },
+  {
+   "estado": "renderizado",
+   "fecha": "2026-12-28T19:58:00+01:00",
+   "por": "sesión de la nube (cse_01N2GCrkxMPGvHvegW4y51TK)"
+  },
+  {
+   "estado": "revisado",
+   "fecha": "2026-12-28T20:26:00+01:00",
+   "por": "Xavi",
+   "nota": "«aprobados»"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-28T20:31:00+01:00",
+   "por": "Claude (chat 28-dic)",
+   "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d078091"
+  }
+ ],
+ "salida": {
+  "mp4": "lote-2027-01-04/sin-monedas-419.mp4",
+  "sha256": "344ad97bc75d6a89f4dd350bdcfac0fbe23c0100dee4faef341c615924cd2897",
+  "bytes": 3362300
+ },
+ "metricool": {
+  "tiktok": 490670878,
+  "instagram": 490670911,
+  "youtube": 490670947
+ }
+}
