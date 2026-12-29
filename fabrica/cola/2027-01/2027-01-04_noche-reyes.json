@@ -48,14 +48,30 @@
    "fecha": "2026-12-28T20:31:00+01:00",
    "por": "Claude (chat 28-dic)",
    "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d078091"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-29T14:22:00+01:00",
+   "por": "Claude (chat 29-dic)",
+   "nota": "vídeo cambiado por la v2 con la animación nueva (misma voz y guion); Xavi, 29-dic 14:19: «todos aprobados». Mismas 3 publicaciones (uuid iguales), ids nuevos; vídeo por URL de d3672f3"
   }
  ],
  "salida": {
+  "mp4": "lote-2027-01-04/noche-reyes-419-v2.mp4",
+  "sha256": "077b3064a68e9ab3f1098bf228f78f92f219ef9098dd6150a6489ea99d70ce8b",
+  "bytes": 5269676
+ },
+ "metricool": {
+  "tiktok": 492070036,
+  "instagram": 492071944,
+  "youtube": 492071971
+ },
+ "salida_v1": {
   "mp4": "lote-2027-01-04/noche-reyes-419.mp4",
   "sha256": "217218a2954fdb76b742bad029131c984e7bfb6515ca539340d43a5d6f383088",
   "bytes": 3108019
  },
- "metricool": {
+ "metricool_v1": {
   "tiktok": 490669608,
   "instagram": 490669629,
   "youtube": 490669661

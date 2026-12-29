@@ -48,14 +48,30 @@
    "fecha": "2026-12-28T20:31:00+01:00",
    "por": "Claude (chat 28-dic)",
    "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d078091"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-29T14:22:00+01:00",
+   "por": "Claude (chat 29-dic)",
+   "nota": "vídeo cambiado por la v2 con la animación nueva (misma voz y guion); Xavi, 29-dic 14:19: «todos aprobados». Mismas 3 publicaciones (uuid iguales), ids nuevos; vídeo por URL de d3672f3"
   }
  ],
  "salida": {
+  "mp4": "lote-2027-01-04/dientes-chuecos-419-v2.mp4",
+  "sha256": "9ef067f2eb4c36d36f42eae647af8a270cf4124d9c844b69d01e2677f45663cc",
+  "bytes": 4967053
+ },
+ "metricool": {
+  "tiktok": 492072187,
+  "instagram": 492072218,
+  "youtube": 492072234
+ },
+ "salida_v1": {
   "mp4": "lote-2027-01-04/dientes-chuecos-419.mp4",
   "sha256": "232331deff6820adbe14b88f781e1f40a61ee063d9937f6856de0acc1ffa8df1",
   "bytes": 3318436
  },
- "metricool": {
+ "metricool_v1": {
   "tiktok": 490672292,
   "instagram": 490672314,
   "youtube": 490672338

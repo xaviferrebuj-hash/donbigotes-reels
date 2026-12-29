@@ -49,14 +49,30 @@
    "fecha": "2026-12-28T20:31:00+01:00",
    "por": "Claude (chat 28-dic)",
    "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de d078091"
+  },
+  {
+   "estado": "programado",
+   "fecha": "2026-12-29T14:22:00+01:00",
+   "por": "Claude (chat 29-dic)",
+   "nota": "vídeo cambiado por la v2 con la animación nueva (misma voz y guion); Xavi, 29-dic 14:19: «todos aprobados». Mismas 3 publicaciones (uuid iguales), ids nuevos; vídeo por URL de d3672f3"
   }
  ],
  "salida": {
+  "mp4": "lote-2027-01-04/enjuague-419-v2.mp4",
+  "sha256": "0a063d8d1e7fe5f9623336ffe7261e2bcb073a5a17c90e62eb52c3077741e591",
+  "bytes": 5220999
+ },
+ "metricool": {
+  "tiktok": 492072267,
+  "instagram": 492072291,
+  "youtube": 492072310
+ },
+ "salida_v1": {
   "mp4": "lote-2027-01-04/enjuague-419.mp4",
   "sha256": "a86eefc67f9368eb3087b60c6abf1f136380e2be3c72559a56af73d555a0760b",
   "bytes": 3458615
  },
- "metricool": {
+ "metricool_v1": {
   "tiktok": 490672403,
   "instagram": 490672420,
   "youtube": 490672435
