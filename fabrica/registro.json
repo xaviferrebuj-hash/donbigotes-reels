@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T09:53:44+01:00",
+  "actualizado": "2026-12-31T09:55:00+01:00",
   "eventos": [
     {
       "fecha": "2026-10-22T21:30:39+00:00",
@@ -273,6 +273,12 @@
       "fecha": "2026-12-24T09:53:44+01:00",
       "tipo": "comprobacion_jueves",
       "resumen": "Publicados (PUBLISHED en Metricool, sin errores): mi-historia-3 (17-dic), nochebuena (18-dic), orden-dientes (21-dic), pasta (22-dic), tiburon (23-dic): 14 publicaciones. Pendientes con ajustes correctos: diente-flojo (26), dentista (27), mas-dinero (28), muela-seis (29), diente-perdido (30): 15 PENDING, TikTok title=text/isAigc/ownBrand, IG REEL isAiGenerated, YT short madeForKids false e isAiGeneratedContent false (§7). Sin publicaciones huérfanas. Próximos 7 días laborables cubiertos (24, 25, 31 y 1 excluidos). Nada programado desde el 2-ene: no existe aún cola/2027-01."
+    },
+    {
+      "fecha": "2026-12-31T09:55:00+01:00",
+      "tipo": "comprobacion_jueves",
+      "resumen": "Publicados (PUBLISHED en Metricool, sin errores): diente-flojo (26-dic), dentista (27), mas-dinero (28), muela-seis (29), diente-perdido (30): 15 publicaciones. Pendientes con ajustes correctos e ids v2 coincidentes: noche-reyes (4-ene), diente-amarillo (5), sin-monedas (6), dientes-chuecos (7), enjuague (8): 15 PENDING; TikTok title=text/isAigc/ownBrand, IG REEL isAiGenerated, YT short madeForKids false e isAiGeneratedContent false (§7). Sin errores ni huérfanas. Próximos 7 días laborables cubiertos (31 y 1 excluidos; 2-3 ene fin de semana). Nada programado desde el 9-ene: no hay piezas en cola para el 11-ene en adelante.",
+      "por": "Claude (tarea del jueves)"
     }
   ]
 }

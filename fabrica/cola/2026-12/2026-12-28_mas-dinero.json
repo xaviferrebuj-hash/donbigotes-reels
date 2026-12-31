@@ -3,7 +3,7 @@
  "fecha": "2026-12-28T20:00:00+01:00",
  "variante": "419",
  "plantilla": "canal",
- "estado": "programado",
+ "estado": "publicado",
  "formato": "Bigotes responde",
  "serie": "La noche del ratón",
  "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-2-17dic). Sin campo voz a propósito: procesar.py no lo vuelve a montar. El texto exacto publicado es el de Metricool.",
@@ -45,6 +45,12 @@
    "fecha": "2026-12-18T23:50:00+01:00",
    "por": "Claude (chat 18-dic)",
    "nota": "TikTok + Reel + Short, 20:00; vídeo por URL de 9c65578"
+  },
+  {
+   "estado": "publicado",
+   "fecha": "2026-12-31T09:55:00+01:00",
+   "por": "Claude (tarea del jueves)",
+   "nota": "PUBLISHED en Metricool en sus 3 redes; sin errores"
   }
  ],
  "salida": {

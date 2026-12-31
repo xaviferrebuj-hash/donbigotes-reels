@@ -3,7 +3,7 @@
  "fecha": "2026-12-27T20:00:00+01:00",
  "variante": "419",
  "plantilla": "canal",
- "estado": "programado",
+ "estado": "publicado",
  "formato": "Bigotes responde",
  "serie": "Misión Sonrisa",
  "nota": "Montado fuera de la fábrica, con la plantilla del canal (don-bigotes, rama nube/tirada-1-17dic, ratoncito_app/tool/nube/canal/). Sin campo voz a propósito: procesar.py no lo vuelve a montar ni en --prueba. Los textos son los del guion; el texto exacto publicado es el de Metricool.",
@@ -53,6 +53,12 @@
    "fecha": "2026-12-17T21:20:00+01:00",
    "por": "Claude (chat 17-dic)",
    "nota": "pieza JSON creada a posteriori para que el vigilante y la tarea del jueves la vean"
+  },
+  {
+   "estado": "publicado",
+   "fecha": "2026-12-31T09:55:00+01:00",
+   "por": "Claude (tarea del jueves)",
+   "nota": "PUBLISHED en Metricool en sus 3 redes; sin errores"
   }
  ],
  "salida": {
